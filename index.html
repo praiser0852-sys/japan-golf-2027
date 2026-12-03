@@ -230,6 +230,105 @@
   .tl-item.is-onsen .dot{background:#FDF7EF;border-color:#F0DFC9;color:var(--miy)}
   .tl-item.is-move .dot{color:#64748B;border-color:#E2E8F0;background:#F8FAFC}
 
+  /* ── stay & course ──────────────────── */
+  .staycard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:13px;box-shadow:var(--shadow);margin-top:9px}
+  .staycard .cthumb{margin-bottom:9px}
+  .villa-top{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+  .villa-top .ico{font-size:20px;line-height:1}
+  .villa-top b{font-size:13.5px;letter-spacing:-.01em}
+  .villa-top small{display:block;font-size:10px;color:var(--muted);font-weight:600;margin-top:1px;line-height:1.35}
+  .staycard p{font-size:11.5px;color:var(--ink2);line-height:1.65}
+  .staycard p b{color:var(--ink)}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:9px}
+  .fact{background:#FAF9F4;border:1px solid var(--line2);border-radius:10px;padding:7px 8px}
+  .fact dt{font-size:9.5px;color:var(--muted);font-weight:800;letter-spacing:.02em}
+  .fact dd{font-size:11.5px;font-weight:700;margin-top:1px;line-height:1.4}
+  .courses{display:grid;gap:8px;margin-top:9px}
+  .course{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+  .course-h{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin-bottom:2px}
+  .course-h b{font-size:13px;letter-spacing:-.01em}
+  .course-h span{font-size:9.5px;font-weight:800;color:var(--oki);background:var(--oki-soft);border-radius:999px;padding:2px 7px}
+  .course-h span.warn{color:var(--miy);background:var(--miy-soft)}
+  .course p{font-size:11px;color:var(--muted);line-height:1.6;margin-top:3px}
+  .course p b{color:var(--ink2)}
+  @media(max-width:339px){.facts{grid-template-columns:1fr}}
+
+  /* ── food · shop · tour cards ────────── */
+  .ph{cursor:zoom-in}
+  .cthumb{position:relative;border-radius:10px;overflow:hidden;background:#EDEAE1;aspect-ratio:16/7;margin:0 0 8px}
+  .cthumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .course.course-link{transition:border-color .2s,box-shadow .2s}
+  .course.course-link:hover{border-color:#C9DACD;box-shadow:0 6px 18px rgba(20,32,25,.07)}
+  .ph:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .sub-h{display:flex;align-items:baseline;gap:7px;margin:18px 0 9px;flex-wrap:wrap}
+  .sub-h b{font-size:14px;font-weight:800;letter-spacing:-.01em}
+  .sub-h span{font-size:10px;color:var(--muted);font-weight:600}
+  .sub-h .ic{color:var(--gold-deep);align-self:center}
+  .zone-chips{display:flex;gap:5px;overflow-x:auto;margin:0 0 10px;padding-bottom:2px;scrollbar-width:none}
+  .zone-chips::-webkit-scrollbar{display:none}
+  .zone-chips button{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;letter-spacing:.01em}
+  .zone-chips button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+  .zone-cnt{font-size:10px;font-weight:700;color:var(--muted);margin:-4px 0 9px;text-align:right;letter-spacing:.01em}
+
+  .eat-grid{display:grid;gap:9px}
+  @media(min-width:620px){.eat-grid{grid-template-columns:1fr 1fr}}
+  .eat-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+  .eat-card[hidden]{display:none}
+  .eat-thumb{position:relative;aspect-ratio:16/9;background:#EDEAE1;overflow:hidden}
+  .eat-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+  .eat-card:hover .eat-thumb img{transform:scale(1.03)}
+  .eat-thumb .noimg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;color:#B9B2A2}
+  .cam{position:absolute;right:7px;bottom:7px;font-size:9.5px;font-weight:800;color:#fff;background:rgba(8,30,26,.68);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 8px;letter-spacing:.01em}
+  .eat-b{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+  .eat-h{display:flex;align-items:flex-start;justify-content:space-between;gap:7px}
+  .eat-h .nm{min-width:0}
+  .eat-h b{font-size:13px;line-height:1.3;letter-spacing:-.01em;display:block}
+  .eat-h small{display:block;font-size:9.5px;color:var(--muted);font-weight:600;margin-top:1px;line-height:1.35}
+  .z{flex:0 0 auto;font-size:9px;font-weight:800;border-radius:999px;padding:2px 7px;white-space:nowrap;line-height:1.6}
+  .z.north{background:var(--oki-soft);color:var(--oki)}
+  .z.onna{background:var(--green-soft);color:var(--green)}
+  .z.naha{background:var(--gold-soft);color:var(--gold-deep)}
+  .z.miy{background:var(--miy-soft);color:var(--miy)}
+  .z.tour{background:var(--gold-soft);color:var(--gold-deep)}
+  .eat-line{font-size:11px;color:var(--ink2);line-height:1.55;display:flex;gap:5px;align-items:flex-start}
+  .eat-line .k{flex:0 0 36px;font-size:9px;font-weight:800;color:var(--muted);padding-top:2px;letter-spacing:.03em}
+  .eat-line .v{flex:1;min-width:0}
+  .eat-line .v b{color:var(--ink);font-weight:800}
+  .eat-tip{margin-top:auto;padding-top:6px;border-top:1px dashed var(--line2);font-size:10.5px;color:var(--gold-deep);font-weight:700;line-height:1.5}
+  .eat-tip b{color:#8A4A08}
+
+  /* shops */
+  .shop-grid{display:grid;gap:7px}
+  @media(min-width:620px){.shop-grid{grid-template-columns:1fr 1fr}}
+  .shop{display:grid;grid-template-columns:76px 1fr;gap:9px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;align-items:stretch;min-width:0}
+  .shop .th{position:relative;border-radius:9px;overflow:hidden;background:#EDEAE1;min-height:66px}
+  .shop .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .shop .th .noimg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:17px;color:#B9B2A2}
+  .shop-b{min-width:0;display:flex;flex-direction:column;gap:2px}
+  .shop-b b{font-size:12px;letter-spacing:-.01em;line-height:1.3}
+  .shop-b .m{font-size:10px;color:var(--muted);font-weight:700}
+  .shop-b p{font-size:10.5px;color:var(--ink2);line-height:1.5;margin-top:1px}
+
+  /* tours */
+  .tour-grid{display:grid;gap:9px}
+  @media(min-width:620px){.tour-grid{grid-template-columns:1fr 1fr}}
+  .tour{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+  .tour .eat-b{gap:5px}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(4,16,14,.9);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+  .lb.open{display:flex}
+  .lb-box{position:relative;width:100%;max-width:820px;max-height:92vh;display:flex;flex-direction:column;background:#07110F;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+  .lb-img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain;background:#07110F}
+  .lb-cap{padding:9px 44px 10px 12px;color:#DCE6E1;font-size:11px;line-height:1.5;background:#07110F}
+  .lb-cap b{display:block;color:#fff;font-size:12.5px;margin-bottom:1px}
+  .lb-close{position:absolute;top:7px;right:7px;width:32px;height:32px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:16px;line-height:1;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.28)}
+  .lb-close:hover{background:rgba(0,0,0,.8)}
+  .lb-ld{position:absolute;left:0;right:0;top:0;bottom:0;display:none;align-items:center;justify-content:center;color:#9FB2AC;font-size:11px;letter-spacing:.02em}
+  .lb.loading .lb-ld{display:flex}
+  .lb.loading .lb-img{opacity:.25}
+  body.lb-open{overflow:hidden}
+
   /* share */
   .share-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:13px;box-shadow:var(--shadow)}
   .share-lead{font-size:11px;color:var(--muted);margin:0 0 8px;line-height:1.55}
@@ -318,7 +417,7 @@
       </button>
     </div>
     <nav class="jump" aria-label="구역 이동">
-      <a href="#compare">한눈에</a><a href="#cost">비용</a><a href="#schedule">일정</a><a href="#share">공유</a>
+      <a href="#compare">한눈에</a><a href="#stay">숙소·골프</a><a href="#eat">맛집·마트</a><a href="#sights">관광</a><a href="#cost">비용</a><a href="#schedule">일정</a><a href="#share">공유</a>
     </nav>
   </div>
 </div>
@@ -494,9 +593,457 @@
   </section>
 
   <!-- 02 ─────────────────────────────── -->
+  <section class="sec" id="stay">
+    <div class="sec-head">
+      <div><div class="kicker">02 · STAY &amp; GOLF</div><h2>숙소와 코스</h2></div>
+      <div class="sec-note">2026-12-03 확인<br>차로 이동 시간</div>
+    </div>
+
+    <div class="take">
+      <svg class="ic"><use href="#i-bed"></use></svg>
+      <div>오키나와 3개 옵션은 <b>숙소 위치가 곧 동선</b>입니다 — 카누차는 북부 리조트, PGM·온나손은 온나, 나하는 시내. 미야자키는 시가이아 안에서 코스 2개가 <b>차 3~5분</b>입니다. 카드를 누르면 실제 사진이 뜹니다.</div>
+    </div>
+
+    <div class="sub-h"><svg class="ic"><use href="#i-bed"></use></svg><b>오키나와</b><span>카누차 · 온나 · 나하</span></div>
+
+    <div class="staycard ph" tabindex="0" role="button" aria-label="카누차 베이 호텔 앤 빌라즈 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/kanucha-hotel.jpg" data-name="카누차 베이 호텔 &amp; 빌라즈" data-cap="名護市安部156-2 · 294실 · 최소 49.6㎡ · 나하공항 차 87분">
+      <div class="cthumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/kanucha-hotel.jpg" alt="카누차 베이 호텔 앤 빌라즈" loading="lazy" width="800" height="800"><span class="cam">📷 사진 보기</span></div>
+      <div class="villa-top"><span class="ico">🏝️</span><div><b>카누차 베이 호텔 &amp; 빌라즈</b><small>Kanucha Bay Hotel &amp; Villas · 名護市安部156-2 · 구 카누차 베이 리조트</small></div></div>
+      <p>80만 평(약 260만㎡) 부지에 <b>294실</b>. 가장 작은 객실이 49.6㎡, 최대 102㎡라 8인이 4실을 쓰면 넉넉합니다. 리조트 안은 <b>골프카트(유료)·무료 순환 트롤리</b>로 움직이고, 전실 발코니에 욕조·제트버스가 있습니다. 레스토랑은 和食 神着·광동 龍宮·뷔페 パラディ·오키나와 くすくす·BBQ クーワクーワ 5곳.</p>
+      <dl class="facts">
+        <div class="fact"><dt>객실</dt><dd>49.6~102㎡ · 294실</dd></div>
+        <div class="fact"><dt>체크인 / 아웃</dt><dd>14:00 / 11:00</dd></div>
+        <div class="fact"><dt>나하공항</dt><dd>차 87분 · 77.7km</dd></div>
+        <div class="fact"><dt>나고 시내</dt><dd>차 28분 · 21.1km</dd></div>
+        <div class="fact"><dt>PGM까지</dt><dd>차 55분 · 44.3km</dd></div>
+        <div class="fact"><dt>1월 수영장</dt><dd>야외풀 휴장</dd></div>
+      </dl>
+    </div>
+
+    <div class="callout warn">
+      <svg class="ic"><use href="#i-warn"></use></svg>
+      <div><b>1월은 바다·야외풀이 닫힙니다</b><p>카누차 해수욕·가든풀은 <b>3월 말~10월</b>만 운영합니다. 1월에 쓸 수 있는 건 <b>발코니 제트버스</b>와 <b>실내 수영장(유료)</b>뿐이고, 하이엇 나하도 옥외 수영장이 3~11월만 엽니다. 물놀이를 기대한 여행이면 이 두 곳은 아닙니다.</p></div>
+    </div>
+
+    <div class="courses">
+      <div class="course ph course-link" tabindex="0" role="button" aria-label="카누차 골프코스 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/kanucha-golf.jpg" data-name="카누차 골프코스" data-cap="名護市安部156-2 · 18홀 파72 6,946야드 · 1993년 오픈 · 자주식 카트">
+        <div class="cthumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/kanucha-golf.jpg" alt="카누차 골프코스" loading="lazy" width="800" height="534"><span class="cam">📷 사진 보기</span></div>
+        <div class="course-h"><b>카누차 골프코스</b><span>숙소 안 · 도보/카트 5분</span></div>
+        <p><b>18홀 파72 6,946야드</b>(블랙), 시사이드·구릉 코스. 아웃 ‘빌리지’는 망고·바나나 과수원 사이를 지나고, 인 ‘시사이드’는 태평양을 정면으로 봅니다. 연못이 없는 대신 벙커 48개로 길을 막고, <b>자주식 승용카트 = 노캐디</b>입니다. 1993년 9월 오픈, 연습장은 없습니다. 숙박객 그린피 평일 ¥31,500 / 주말 ¥38,500.</p>
+      </div>
+      <div class="course ph course-link" tabindex="0" role="button" aria-label="PGM 골프 리조트 오키나와 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/pgm-okinawa.jpg" data-name="PGM 골프 리조트 오키나와" data-cap="恩納村冨着1043 · 27홀 파108 · 18홀 환산 7,015야드 · 설계 松山桂司">
+        <div class="cthumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/pgm-okinawa.jpg" alt="PGM 골프 리조트 오키나와" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="course-h"><b>PGM 골프 리조트 오키나와</b><span>온나 · 카누차 55분</span></div>
+        <p><b>27홀 파108</b>(부겐빌레아·히비스커스·데이고) 150만㎡, 18홀 환산 7,015야드 파72. 설계는 <b>마쓰야마 게이지</b>, 자주식 카트로 도는 구릉 코스입니다. 石川IC에서 10km. 1월 실측 그린피 <b>평일 ¥22,740 / 주말 ¥27,995</b>로 이번 후보 중 가장 쌉니다.</p>
+      </div>
+    </div>
+
+    <div class="staycard ph" tabindex="0" role="button" aria-label="하이엇 리젠시 나하 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/hyatt-naha.jpg" data-name="하이엇 리젠시 나하 오키나와" data-cap="那覇市牧志3-6-20 · 294실 · 국제거리 도보 3분 · 2015년 오픈">
+      <div class="cthumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/hyatt-naha.jpg" alt="하이엇 리젠시 나하" loading="lazy" width="800" height="534"><span class="cam">📷 사진 보기</span></div>
+      <div class="villa-top"><span class="ico">🏙️</span><div><b>하이엇 리젠시 나하 오키나와</b><small>Hyatt Regency Naha · 那覇市牧志3-6-20 · 294실</small></div></div>
+      <p>2015년 오픈, <b>294실</b>, 스탠다드 트윈 28㎡·전실 금연. 18층에 <b>MILANO GRILL·the bar</b>가 있어 나하 야경을 보며 저녁을 먹을 수 있습니다. 무엇보다 위치가 값입니다 — <b>국제거리 도보 3분, 마키시 공설시장 2분, 야타이무라 4분, 유이레일 마키시역 8분</b>. 주차는 113대 ¥1,500/박(예약 불가, 선착순).</p>
+      <dl class="facts">
+        <div class="fact"><dt>객실</dt><dd>28㎡ 트윈 · 294실</dd></div>
+        <div class="fact"><dt>체크인 / 아웃</dt><dd>15:00 / 11:00</dd></div>
+        <div class="fact"><dt>국제거리</dt><dd>도보 3분</dd></div>
+        <div class="fact"><dt>마키시 시장</dt><dd>도보 2분</dd></div>
+        <div class="fact"><dt>PGM까지</dt><dd>차 53분 · 42.0km</dd></div>
+        <div class="fact"><dt>야외 수영장</dt><dd>3~11월만</dd></div>
+      </dl>
+    </div>
+    <div class="callout info">
+      <svg class="ic"><use href="#i-car"></use></svg>
+      <div><b>나하 숙소는 골프장까지 53분</b><p>나하에서 PGM까지 42km·53분이라 <b>첫날 티오프를 30~60분 늦추거나</b> 새벽 출발해야 합니다. 대신 저녁은 국제거리·야타이무라·마키시 시장이 모두 도보권이라, 골프 2라운드 + 시내 미식이 목적이면 이 조합이 맞습니다.</p></div>
+    </div>
+
+    <div class="sub-h"><svg class="ic"><use href="#i-flag"></use></svg><b>미야자키</b><span>시가이아 · 피닉스 CC · 톰 왓슨</span></div>
+
+    <div class="staycard ph" tabindex="0" role="button" aria-label="피닉스 시가이아 오션 타워 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/seagaia-oceantower.jpg" data-name="피닉스 시가이아 오션 타워" data-cap="宮崎市山崎町浜山 · 734실 · 전객실 오션뷰 50㎡ · 옛 쉐라톤 그랜드 오션">
+      <div class="cthumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/seagaia-oceantower.jpg" alt="피닉스 시가이아 오션 타워" loading="lazy" width="800" height="533"><span class="cam">📷 사진 보기</span></div>
+      <div class="villa-top"><span class="ico">♨️</span><div><b>피닉스 시가이아 오션 타워</b><small>Phoenix Seagaia Ocean Tower · 宮崎市山崎町浜山 · 734실</small></div></div>
+      <p>높이 <b>154m</b>, 734실. 전 객실이 <b>동향 오션뷰</b>이고 스탠다드가 <b>50㎡</b>로 넓습니다. 예전 이름이 <b>쉐라톤 그랜드 오션 리조트</b>라 ‘쉐라톤’으로 부르는 사람이 많은데, 지금은 시가이아 직영 오션 타워입니다. 구역 안에 천연온천 <b>松泉宮</b>, 실내·야외 수영장, 스파, 레스토랑이 있고 <b>주차는 전 구역 무료</b>입니다.</p>
+      <dl class="facts">
+        <div class="fact"><dt>객실</dt><dd>50㎡ 오션뷰 · 734실</dd></div>
+        <div class="fact"><dt>체크인 / 아웃</dt><dd>14:00 / 11:00</dd></div>
+        <div class="fact"><dt>미야자키공항</dt><dd>차 25분 · 13.1km</dd></div>
+        <div class="fact"><dt>시내(西橘)</dt><dd>차 27분 · 9.4km</dd></div>
+        <div class="fact"><dt>톰 왓슨</dt><dd>차 3분 · 1.1km</dd></div>
+        <div class="fact"><dt>피닉스 CC</dt><dd>차 5분 · 2.0km</dd></div>
+      </dl>
+    </div>
+
+    <div class="courses">
+      <div class="course ph course-link" tabindex="0" role="button" aria-label="피닉스 컨트리 클럽 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/phoenix-cc.jpg" data-name="피닉스 컨트리 클럽" data-cap="宮崎市塩路浜山3083 · 27홀 파108 10,262야드 · 시사이드 · 설계 大橋剛吉">
+        <div class="cthumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/phoenix-cc.jpg" alt="피닉스 컨트리 클럽" loading="lazy" width="800" height="533"><span class="cam">📷 사진 보기</span></div>
+        <div class="course-h"><b>피닉스 컨트리 클럽</b><span class="warn">캐디·도보 기본</span></div>
+        <p><b>27홀 파108 10,262야드</b>의 시사이드 코스, 설계 오하시 고키치. 벙커 77개에 연못 4개가 걸리고 뉴벤트 그린입니다.던롭 피닉스 토너먼트가 열리는 곳으로 이름값은 확실하지만, <b>기본 상품이 캐디 필수·도보</b>라 8인 라운드에서는 시간과 체력이 더 듭니다.</p>
+      </div>
+      <div class="course ph course-link" tabindex="0" role="button" aria-label="톰 왓슨 골프코스 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/tom-watson.jpg" data-name="톰 왓슨 골프코스" data-cap="宮崎市山崎町浜山 · 18홀 파72 6,984야드 · 톰 왓슨 설계 · 노캐디 카트">
+        <div class="cthumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/tom-watson.jpg" alt="톰 왓슨 골프코스" loading="lazy" width="800" height="548"><span class="cam">📷 사진 보기</span></div>
+        <div class="course-h"><b>톰 왓슨 골프코스</b><span>노캐디 · 카트</span></div>
+        <p><b>18홀 파72 6,984야드</b>, 1993년 7월 오픈. 톰 왓슨이 설계·감수했고 “벙커를 만들기보다 소나무 한 그루를 남긴다”는 철학대로 <b>흑송림이 홀을 나눕니다</b>. 경사가 적고 벤트 그린이라 걸어도 편하고, IN은 오션 타워를 정면으로 보고 티샷합니다. <b>노캐디 승용카트</b>라 100% 노캐디를 원하면 이 코스가 답입니다.</p>
+      </div>
+      <div class="course ph course-link" tabindex="0" role="button" aria-label="쇼센큐 온천 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/shosenkyu.jpg" data-name="松泉宮 (쇼센큐) 천연온천" data-cap="시가이아 구역 내 · 숙박객 이용 · 실내·노천">
+        <div class="cthumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/shosenkyu.jpg" alt="쇼센큐 온천" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="course-h"><b>松泉宮 · 쇼센큐 온천</b><span>숙소 안</span></div>
+        <p>시가이아 구역의 천연온천. 라운드 뒤 <b>온천 → 석식 → 온천</b>이 이 여행의 핵심이라면 미야자키 쪽입니다. 이용 시간과 입욕료는 체크인 때 프런트에서 확인하세요(상품에 포함 여부가 다릅니다).</p>
+      </div>
+    </div>
+
+    <div class="callout info">
+      <svg class="ic"><use href="#i-check"></use></svg>
+      <div><b>옵션별 숙소 매칭</b><p><b>카누차 자유골프</b>→카누차 베이 · <b>PGM+온나손</b>→온나 리조트 · <b>나하 시내</b>→하이엇 리젠시 · <b>시가이아 VIP</b>→오션 타워 · <b>미야자키 노캐디 자유</b>→시가이아 또는 시내 호텔. 위 사진과 아래 비용 시뮬레이터의 상품을 같이 보세요.</p></div>
+    </div>
+  </section>
+
+  <!-- 06 ─────────────────────────────── -->
+  <section class="sec" id="eat">
+    <div class="sec-head">
+      <div><div class="kicker">03 · EAT &amp; SHOP</div><h2>동선별 맛집 · 마트</h2></div>
+      <div class="sec-note">2026-12-03 조회<br>가격은 1인 · 100엔=950원</div>
+    </div>
+
+    <div class="take">
+      <svg class="ic"><use href="#i-food"></use></svg>
+      <div>가격은 <b>1인</b>이고 8인이면 ×8입니다. 영업시간·휴무는 2026-12-03 구글·공식 표기 기준이라, <b>1/21(목)~23(토)</b>와 <b>1/22(금)~24(일)</b> 중 어느 쪽이냐에 따라 갈립니다 — 목요일 휴무인 집(道の駅 許田, 名護や。)과 토·일 휴무인 집(鶏炬)을 카드에 표시했습니다. 8인은 큰 테이블이 드물어 <b>예약</b>이 안전합니다.</div>
+    </div>
+
+    <div class="zone-chips" id="eatZones" role="group" aria-label="동선 필터">
+      <button type="button" data-zone="all" aria-pressed="true">전체 16</button>
+      <button type="button" data-zone="north" aria-pressed="false">카누차·나고 4</button>
+      <button type="button" data-zone="onna" aria-pressed="false">온나·PGM 4</button>
+      <button type="button" data-zone="naha" aria-pressed="false">나하 시내 3</button>
+      <button type="button" data-zone="miy" aria-pressed="false">미야자키 5</button>
+    </div>
+    <p class="zone-cnt" id="eatCnt">16곳 · 가격은 1인</p>
+
+    <div class="eat-grid" id="eatGrid">
+
+      <article class="eat-card ph" data-zone="north" tabindex="0" role="button" aria-label="산바루 소바 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/yanbaru-soba.jpg" data-name="山原そば (산바루 소바)" data-cap="본부초 이즈미70-1 · 구글 4.2(1,008) · 11:00~15:00 · 월·화 휴무">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/yanbaru-soba.jpg" alt="산바루 소바, 본부초" loading="lazy" width="800" height="707"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>山原そば</b><small>오키나와 소바 · 본부초 이즈미</small></span><span class="z north">카누차 40분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>40분</b>(27.0km) · 美ら海수족관에서 15분</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>11:00~15:00</b> · 고기 소진 시 조기 마감 · <b>월·화 휴무</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">소키소바 ¥950 · 삼매육소바 ¥850 · 소(小) ¥650~750</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥650~950</b> (약 6~9천 원) · 현금만</span></div>
+          <p class="eat-tip">1/21~24 모두 영업 · 주차 15대 · 오후 2시 전 도착</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="north" tabindex="0" role="button" aria-label="오키나와 육처 나고야 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/nagoya.jpg" data-name="沖縄肉処 名護や。" data-cap="名護市伊差川19-1 · 구글 4.8(1,386) · 11:00~16:00 / 18:00~22:00 · 목 휴무">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/nagoya.jpg" alt="오키나와 육처 나고야" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>沖縄肉処 名護や。</b><small>오키나와 와규 야키니쿠 · 나고</small></span><span class="z north">카누차 25분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>25분</b>(17.5km) · 나고 시내</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>11:00~16:00 / 18:00~22:00</b> · <b>목요일 휴무</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">오키나와 와규 모둠 · 점심 정식 · 등심·갈비</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥3,000~5,000</b> (약 2.9~4.8만 원)</span></div>
+          <p class="eat-tip">1/21(목) 불가 · 1/22(금)~24(일)만 · 예약 권장</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="north" tabindex="0" role="button" aria-label="스테이크하우스 88 Jr 나고점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/steak88-nago.jpg" data-name="ステーキハウス88 Jr 나고점" data-cap="名護市宇茂佐の森1-1-2 · 구글 4.2(308) · 11:00~22:00 매일">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/steak88-nago.jpg" alt="스테이크하우스 88 Jr 나고점" loading="lazy" width="800" height="533"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>ステーキハウス88 Jr</b><small>오키나와 스테이크 · 나고</small></span><span class="z north">카누차 26분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>26분</b>(16.9km) · 나고 시내</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>11:00~22:00</b> · 연중무휴</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">히레·로스 스테이크, 함박, 라이스·수프 세트</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥2,000~3,500</b> (약 1.9~3.3만 원)</span></div>
+          <p class="eat-tip">도착일 점심에 가장 안전 · 주차 넉넉 · 4일 모두 영업</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="north" tabindex="0" role="button" aria-label="시마아카리 나고점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/shimaakari.jpg" data-name="島あかり 名護店 (시마아카리)" data-cap="名護市幸喜96-1 · 구글 4.6(455) · 17:30~23:30 · 월 휴무 · 현금만">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/shimaakari.jpg" alt="시마아카리 나고점" loading="lazy" width="800" height="1067"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>島あかり 名護店</b><small>오키나와 요리 이자카야 · 나고</small></span><span class="z north">카누차 28분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>28분</b>(21.1km) · 부세나 리조트 옆</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>17:30~23:30</b> · <b>월요일 휴무</b> · 전석 금연</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">미준 튀김 · 고야참푸루 · 해부도 · 마무리 소바 · 三線 라이브</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥5,000~6,000</b> (약 4.8~5.7만 원) + 주류</span></div>
+          <p class="eat-tip">현금만 · 카드 불가 · 8인은 예약 · 4일 모두 영업</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="onna" tabindex="0" role="button" aria-label="오션 Boo 온나점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/oceanboo.jpg" data-name="아구豚しゃぶ専門店 オーシャンBoo! 恩納村店" data-cap="恩納村前兼久6497-1 · 구글 4.3(218) · 17:00~22:00 · 토·일 런치 12:00~15:00">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/oceanboo.jpg" alt="오션 Boo 온나점 아구 샤부" loading="lazy" width="800" height="533"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>オーシャンBoo! 恩納村店</b><small>아구 돼지 샤부샤부 전문 · 온나</small></span><span class="z onna">PGM 5분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>5분</b>(2.1km) · 나하 방면 前兼久</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>17:00~22:00</b>(L.O.21:00) · 토·일 12:00~15:00 런치</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">아구 샤부 세트 5품 ¥2,950 · 차폰(모즈쿠)·섬두부·차부</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥3,000~4,000</b> (약 2.8~3.8만 원) · 2인부터</span></div>
+          <p class="eat-tip">자체 육수 · 40석 규모라 8인은 예약 필요</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="onna" tabindex="0" role="button" aria-label="류큐노 우시 온나 본관 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/ryukyu-ushi.jpg" data-name="焼肉 琉球の牛 恩納本館" data-cap="恩納村前兼久909-2 · 구글 4.8(6,755) · 16:30~23:00 · 연중무휴">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/ryukyu-ushi.jpg" alt="류큐노 우시 온나 본관" loading="lazy" width="800" height="665"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>琉球の牛 恩納本館</b><small>오키나와 와규 야키니쿠 · 온나</small></span><span class="z onna">PGM 5분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>5분</b>(2.2km) · 문비치 도보 7분</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>16:30~23:00</b>(L.O.22:15) · 연중무휴</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">스페셜 세트 ¥2,980~ · 특선 아부리 스시 · A5 오키나와 와규</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥4,000~5,000</b> (약 3.8~4.8만 원) + 서비스료 ¥250</span></div>
+          <p class="eat-tip">본관 60석 · <b>5인 이상은 별관(도보 3분)</b> 예약 → 8인은 별관</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="onna" tabindex="0" role="button" aria-label="시마부타야 온나 본점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/shimabutaya.jpg" data-name="沖縄料理 しまぶた屋 恩納本店" data-cap="恩納村恩納6369-1 · 구글 4.7(2,237) · 17:00~23:00 · 화·수 휴무(구글)">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/shimabutaya.jpg" alt="시마부타야 온나 본점" loading="lazy" width="800" height="533"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>しまぶた屋 恩納本店</b><small>아구 돼지 세이로무시 · 온나</small></span><span class="z onna">PGM 11분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>11분</b>(6.6km) · 온나손 중심</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>17:00~23:00</b> · <b>화·수 휴무</b>(구글) · 테이블차지 ¥380</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">야んばる아구 세이로무시 코스 ¥4,300(90분·8품) · 시마쿠로 ¥4,800</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥4,300~5,000</b> (약 4.1~4.8만 원)</span></div>
+          <p class="eat-tip">1/21~24 영업 · 8인 이상은 취소 규정 별도 → 예약 시 확인</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="onna" tabindex="0" role="button" aria-label="산신노 하나 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/sanshin-nohana.jpg" data-name="三線の花 (산신노 하나)" data-cap="恩納村富着756-1 · 구글 4.1(1,334) · 17:00~23:00 매일">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/sanshin-nohana.jpg" alt="산신노 하나" loading="lazy" width="800" height="450"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>三線の花</b><small>오키나와 이자카야 · 온나</small></span><span class="z onna">PGM 4분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>4분</b>(1.7km) · PGM 바로 아래</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>17:00~23:00</b> · 연중무휴</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">오키나와 요리·이자카야 메뉴 전반 · 三線 라이브</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥3,000~4,500</b> (약 2.9~4.3만 원)</span></div>
+          <p class="eat-tip">온나 대형 이자카야 · 8인 단체석 가능 · 라운드 뒤 늦은 저녁에</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="naha" tabindex="0" role="button" aria-label="국제거리 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/kokusai-dori.jpg" data-name="国際通り (국제거리)" data-cap="那覇市牧志 · 하이엇 도보 3분 · 상점 10:00~22:00경 · 일요일 보행자 천국">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/kokusai-dori.jpg" alt="국제거리, 나하" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>国際通り</b><small>나하 대표 거리 · 1.6km</small></span><span class="z naha">도보 3분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">하이엇에서 <b>도보 3분</b> · 유이레일 牧志驛 8분</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">상점 <b>10:00~22:00</b>경 · 식당은 더 늦게</span></div>
+          <div class="eat-line"><span class="k">먹거리</span><span class="v">스테이크 · 오키나와 소바 · 사타안다기 · 디저트</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>먹거리 1인 ¥500~2,000</b> (약 5천~1.9만 원)</span></div>
+          <p class="eat-tip"><b>일요일은 보행자 천국</b> · 1/22(금)·23(토) 밤이 가장 붐빔</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="naha" tabindex="0" role="button" aria-label="나하 야타이무라 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/yataimura.jpg" data-name="国際通り屋台村 (나하 야타이무라)" data-cap="那覇市牧志3-11-17 · 구글 4.0(2,191) · 12:00~24:00 매일">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/yataimura.jpg" alt="나하 야타이무라" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>国際通り屋台村</b><small>포장마차촌 · 20여 개 노점</small></span><span class="z naha">도보 4분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">하이엇에서 <b>도보 4분</b></span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>12:00~24:00</b> · 매일</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">꼬치·해산물·소바·아구 요리, 가게마다 다름</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥2,000~3,500</b> (약 1.9~3.3만 원)</span></div>
+          <p class="eat-tip">8인은 한집에 못 앉음 → 2~3팀으로 나눠 앉기</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="naha" tabindex="0" role="button" aria-label="마키시 공설시장 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/makishi-market.jpg" data-name="第一牧志公設市場 (마키시 공설시장)" data-cap="那覇市松尾2-10-1 · 구글 4.1(3,359) · 08:00~22:00 매일">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/makishi-market.jpg" alt="마키시 공설시장" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>第一牧志公設市場</b><small>나하의 부엌 · 1F 재료 / 2F 식당</small></span><span class="z naha">도보 2분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">하이엇에서 <b>도보 2분</b></span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>08:00~22:00</b> · 매일</span></div>
+          <div class="eat-line"><span class="k">방법</span><span class="v">1F에서 생선·육류 구입 → 2F 식당에 조리 의뢰</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v">시가 + <b>조리비 1인 ¥500~1,000</b>(가게마다)</span></div>
+          <p class="eat-tip">2F 큰 테이블은 8인 예약 · 11시대가 한산 · 현금 챙기기</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="miy" tabindex="0" role="button" aria-label="히토츠바 미야치쿠 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/miyachiku.jpg" data-name="鉄板焼ステーキ 一ツ葉ミヤチク" data-cap="宮崎市新別府町前浜1401-255 · 구글 4.5(1,482) · 런치 11:00~15:00 / 디너 17:00~21:30">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/miyachiku.jpg" alt="히토츠바 미야치쿠" loading="lazy" width="800" height="1067"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>一ツ葉ミヤチク</b><small>미야자키규 철판 스테이크 · 신베푸</small></span><span class="z miy">시가이아 10분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>10분</b>(4.9km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">런치 <b>11:00~15:00</b>(L.O.14:00) · 디너 <b>17:00~21:30</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">미야자키규 모모 150g ¥4,200 · 로스 ¥7,000 · 히레 ¥11,000</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥4,200~7,000</b> (약 4.0~6.7만 원) · 샐러드·드링크바 포함</span></div>
+          <p class="eat-tip">85분 좌석제 · 4인 이상 예약 권장 · 라이스 또는 차한 선택</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="miy" tabindex="0" role="button" aria-label="오구라 본점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/ogura.jpg" data-name="レストラン おぐら 本店" data-cap="宮崎市橘通東3-4-24 · 구글 4.2(3,463) · 11:00~15:00 / 17:00~20:30 · 화 휴무">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/ogura.jpg" alt="오구라 본점" loading="lazy" width="800" height="566"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>おぐら 本店</b><small>치킨난반 원조 · 1956년 창업</small></span><span class="z miy">시가이아 24분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>24분</b>(9.3km) · 橘通東</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>11:00~15:00</b>(L.O.14:30) · <b>17:00~20:30</b> · <b>화 휴무</b>(수 휴무 주 있음)</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">치킨난반 ¥1,400(라이스 포함) · 비즈니스 세트 ¥1,400</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥1,400~1,800</b> (약 1.3~1.7만 원)</span></div>
+          <p class="eat-tip"><b>주차 없음</b> · 1/21~24 영업 · 59석이라 8인은 피크 피하기</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="miy" tabindex="0" role="button" aria-label="토리코 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/toriko.jpg" data-name="炭火もも焼き 鶏炬 (토리코)" data-cap="宮崎市広島2-5-23 · 구글 4.7(192) · 18:00~21:30 · 토·일 휴무">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/toriko.jpg" alt="토리코, 미야자키" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>鶏炬</b><small>지토리 숯불 모모야키 · 미야자키역</small></span><span class="z miy">시가이아 21분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>21분</b>(10.3km) · 아미로드</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>18:00~21:30</b> · <b>토·일 휴무</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">지토리 탄카 모모야키 · 회 · 런치 치킨난반 ¥800</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥3,000~4,500</b> (약 2.9~4.3만 원)</span></div>
+          <p class="eat-tip"><b>1/21(목)·1/22(금)만</b> · 1/23(토)·24(일)은 휴무</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="miy" tabindex="0" role="button" aria-label="마스모토 신베푸 본점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/masumoto.jpg" data-name="辛麺屋 桝元 新別府本店 (카라멘)" data-cap="宮崎市新別府町土田174-1 · 구글 3.7(730) · 11:00~22:00(금·토 23:00)">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/masumoto.jpg" alt="마스모토 신베푸 본점" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>辛麺屋 桝元 新別府本店</b><small>카라멘 원조 · 신베푸</small></span><span class="z miy">시가이아 11분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>11분</b>(5.2km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>11:00~22:00</b> · 금·토 23:00까지</span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">원조 카라멘 ¥1,020~ · 0~30배(3배가 표준) · 콘냐쿠면</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥1,000~1,500</b> (약 1.0~1.4만 원)</span></div>
+          <p class="eat-tip">라운드 뒤 야식·해장 · 매일 영업 · 주차 있음</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="miy" tabindex="0" role="button" aria-label="오자키규노 쿠라시타 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/ozaki-kurashita.jpg" data-name="宮崎焼肉 尾崎牛のくらした" data-cap="宮崎市橘通西3-3-17 · 구글 4.3(513) · 17:30~23:00 · 월 휴무 · 전석 흡연 가능">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/ozaki-kurashita.jpg" alt="오자키규노 쿠라시타" loading="lazy" width="660" height="370"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>尾崎牛のくらした</b><small>오자키규 야키니쿠 · 一番街</small></span><span class="z miy">시가이아 26분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>26분</b>(9.3km) · 橘通西</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>17:30~23:00</b> · <b>월요일 휴무</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">華코스 12품 ¥7,000 · 飲み放題 포함 ¥8,000 · 오자키규 모둠 150g</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ¥7,000~9,000</b> (약 6.7~8.6만 원)</span></div>
+          <p class="eat-tip"><b>전석 흡연(가열식)·20세 미만 입장 불가</b> · 8인 예약 가능</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="sub-h"><svg class="ic"><use href="#i-cart"></use></svg><b>장보기 마트</b><span>물·얼음·과일·주류·기념품</span></div>
+
+    <div class="shop-grid">
+      <div class="shop ph" tabindex="0" role="button" aria-label="산에이 아가리에 쇼핑타운 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/sana-agari.jpg" data-name="サンエー あがりえショッピングタウン (산에이)" data-cap="名護市東江1-2-13 · 차 24분 · 09:00~22:00">
+        <div class="th"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/sana-agari.jpg" alt="산에이 아가리에" loading="lazy" width="800" height="511"></div>
+        <div class="shop-b"><b>サンエー あがりえ</b><div class="m">차 24분(16.0km) · 09:00~22:00</div><p>오키나와 최대 슈퍼 체인. 반찬·주류·과일·생필품이 한 번에. 8인 2박 장보기는 여기서.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="맥스밸류 나고점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/maxvalu-nago.jpg" data-name="マックスバリュ名護店" data-cap="名護市宮里1592 · 차 29분 · 24시간">
+        <div class="th"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/maxvalu-nago.jpg" alt="맥스밸류 나고점" loading="lazy" width="800" height="450"></div>
+        <div class="shop-b"><b>マックスバリュ名護</b><div class="m">차 29분(20.6km) · 24시간</div><p>늦게 도착해도 열려 있음. 물·얼음·맥주·조식거리. 카누차에서 가장 믿을 만한 심야 선택.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="미치노에키 쿄다 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/michi-no-eki-kyoda.jpg" data-name="道の駅 許田 (미치노에키 쿄다)" data-cap="名護市許田17-1 · 차 24분 · 08:30~19:00 · 목요일 휴무">
+        <div class="th"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/michi-no-eki-kyoda.jpg" alt="미치노에키 쿄다" loading="lazy" width="800" height="1067"></div>
+        <div class="shop-b"><b>道の駅 許田</b><div class="m">차 24분(17.4km) · 08:30~19:00 · <b>목 휴무</b></div><p>공항에서 북부로 올라오는 길목. 산지 과일·사타안다기·푸드코트. <b>1/21(목)은 문 닫음.</b></p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="돈키호테 국제거리점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/donki-kokusai.jpg" data-name="ドン・キホーテ 国際通り店" data-cap="那覇市松尾2-8-19 · 도보 8분 · 09:00~05:00">
+        <div class="th"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/donki-kokusai.jpg" alt="돈키호테 국제거리점" loading="lazy" width="800" height="450"></div>
+        <div class="shop-b"><b>ドン・キホーテ 国際通り</b><div class="m">도보 8분(0.5km) · 09:00~05:00</div><p>기념품·과자·약·주류를 한 번에. 새벽 5시까지라 마지막 날 밤에도 가능.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="메가돈키 기노완 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/megadonki-ginowan.jpg" data-name="MEGAドン・キホーテ 宜野湾店" data-cap="宜野湾市大山7-7-12 · 온나↔나하 중간 · 09:00~05:00">
+        <div class="th"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/megadonki-ginowan.jpg" alt="메가돈키 기노완" loading="lazy" width="800" height="534"></div>
+        <div class="shop-b"><b>MEGAドンキ 宜野湾</b><div class="m">온나↔나하 중간 · 09:00~05:00</div><p>규모가 큰 메가돈키. 온나에서 나하로 내려오는 길에 들러 대량 장보기.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="이온몰 미야자키 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/aeon-miyazaki.jpg" data-name="イオンモール宮崎" data-cap="宮崎市新別府町江口862-1 · 차 12분 · 10:00~21:00">
+        <div class="th"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/aeon-miyazaki.jpg" alt="이온몰 미야자키" loading="lazy" width="800" height="540"></div>
+        <div class="shop-b"><b>イオンモール宮崎</b><div class="m">차 12분(5.6km) · 10:00~21:00</div><p>이온 슈퍼+전문점. 미야자키규·과일·주류·기념품까지 한 번에. 시가이아에서 가장 가까운 대형몰.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="맥스밸류 미야자키역동점 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/maxvalu-miyazaki.jpg" data-name="マックスバリュ宮崎駅東店" data-cap="宮崎市宮崎駅東3-1-2 · 차 19분 · 24시간">
+        <div class="th"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/maxvalu-miyazaki.jpg" alt="맥스밸류 미야자키역동점" loading="lazy" width="800" height="450"></div>
+        <div class="shop-b"><b>マックスバリュ宮崎駅東</b><div class="m">차 19분(8.2km) · 24시간</div><p>숙소 조식 전 물·과일·커피. 귀국일 아침에도 열려 있음.</p></div>
+      </div>
+    </div>
+
+    <div class="callout info">
+      <svg class="ic"><use href="#i-cal"></use></svg>
+      <div><b>날짜별로 맞춘 한 끼</b><p><b>1/21(목)</b> 도착 10:35 → 나고 시내 점심(ステーキ88·ちだもと食堂) → 카누차 18홀 → 저녁 <b>島あかり</b>. 道の駅 許田·名護や。는 목요일 휴무라 이날은 빠집니다.<br><b>1/22(금)</b> 라운드 뒤 <b>名護や。</b> 또는 온나로 내려가 <b>しまぶた屋</b>(카누차에서 55분).<br><b>1/23(토)</b> 마지막 라운드 뒤 <b>琉球の牛</b>(8인은 별관) 또는 <b>Ocean Boo</b>.<br><b>미야자키</b>는 도착일 <b>一ツ葉ミヤチク</b>(10분), 2일차 <b>おぐら</b>·<b>尾崎牛</b>·<b>西橘通り</b>, 3일차 아침 <b>桝元</b>이 동선에 맞습니다. <b>鶏炬</b>는 1/23·24 휴무.</p></div>
+    </div>
+  </section>
+
+  <!-- 07 ─────────────────────────────── -->
+  <section class="sec" id="sights">
+    <div class="sec-head">
+      <div><div class="kicker">04 · SIGHTS</div><h2>관광 · 온천 · 밤거리</h2></div>
+      <div class="sec-note">라운드 전후<br>반나절 동선</div>
+    </div>
+
+    <div class="take">
+      <svg class="ic"><use href="#i-spark"></use></svg>
+      <div>이 여행은 <b>2라운드가 기본</b>이라 관광은 반나절짜리로 골라야 합니다. 오키나와는 <b>美ら海수족관</b>이 카누차에서 55분, 미야자키는 <b>青島神社</b>가 시가이아에서 34분입니다. 저녁은 오키나와 <b>야타이무라</b>, 미야자키 <b>西橘通り</b>가 각각의 ‘야시장’ 역할을 합니다.</div>
+    </div>
+
+    <div class="tour-grid">
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="추라우미 수족관 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/churaumi.jpg" data-name="오키나와 추라우미 수족관" data-cap="본부초 이시카와424 · 구글 4.6(75,144) · 08:30~18:30 · 성인 ¥2,180">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/churaumi.jpg" alt="추라우미 수족관" loading="lazy" width="800" height="527"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>추라우미 수족관</b><small>세계 최대급 아쿠아리움 · 본부초</small></span><span class="z tour">카누차 55분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>55분</b>(38.0km) · 山原そば에서 15분</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>08:30~18:30</b>(최종입관 17:30) · 휴관 없음</span></div>
+          <div class="eat-line"><span class="k">입장</span><span class="v">성인 <b>¥2,180</b> · 8인 17,440엔(약 16.6만 원)</span></div>
+          <p class="eat-tip">2~3시간 필요 · 라운드 없는 날 오전에 · 점심은 山原そば와 묶기</p>
+        </div>
+      </article>
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="코우리섬 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/kouri.jpg" data-name="古宇利島 (코우리섬)" data-cap="今帰仁村古宇利 · 구글 4.6(1,441) · 다리 무료 · 해변·하트록">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/kouri.jpg" alt="코우리섬" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>古宇利島</b><small>다리로 건너는 섬 · 하트록</small></span><span class="z tour">카누차 45분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>45분</b>(29.4km) · 1,960m 다리</span></div>
+          <div class="eat-line"><span class="k">비용</span><span class="v">다리 <b>무료</b> · 해변 주차 ¥300~1,000</span></div>
+          <div class="eat-line"><span class="k">볼 것</span><span class="v">코우리 해변 · 하트록 · 전망대 · 사탕수수 주스</span></div>
+          <p class="eat-tip">1월은 바람이 강함 · 1시간 반이면 충분 · 카누차에서 왕복 1시간 30분</p>
+        </div>
+      </article>
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="만자모 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/manzamo.jpg" data-name="万座毛 (만자모)" data-cap="恩納村 · 구글 4.2(24,453) · 08:00~20:00 · 무료">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/manzamo.jpg" alt="만자모" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>万座毛</b><small>코끼리바위 절벽 · 온나</small></span><span class="z tour">카누차 49분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>49분</b>(35.0km) · PGM에서 15분</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>08:00~20:00</b> · 입장 무료(주차 ¥100)</span></div>
+          <div class="eat-line"><span class="k">소요</span><span class="v">30~40분 · 해 질 무렵이 가장 좋음</span></div>
+          <p class="eat-tip">온나 숙소를 쓰는 PGM 옵션이면 라운드 뒤 30분 코스로 딱</p>
+        </div>
+      </article>
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="부세나 해중공원 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/busena.jpg" data-name="ブセナ海中公園" data-cap="名護市喜瀬1744-1 · 구글 4.3(4,095) · 09:00~17:30">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/busena.jpg" alt="부세나 해중공원" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>ブセナ海中公園</b><small>해중전망탑·글라스보트 · 나고</small></span><span class="z tour">카누차 32분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>32분</b>(23.0km) · 島あかり와 5분</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>09:00~17:30</b> · 해중탑 ¥1,050 / 글라스보트 ¥1,560</span></div>
+          <div class="eat-line"><span class="k">소요</span><span class="v">1시간 · 바다가 거칠면 글라스보트 운휴</span></div>
+          <p class="eat-tip">비 오는 날 대안 · 島あかり 저녁과 같은 날 묶기</p>
+        </div>
+      </article>
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="아오시마 신사 사진 보기" data-img="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/aoshima.jpg" data-name="青島神社 (아오시마 신사)" data-cap="宮崎市青島2-13-1 · 구글 4.4(6,014) · 08:00~17:30 · 무료">
+        <div class="eat-thumb"><img src="https://praiser0852-sys.github.io/japan-golf-2027/images/japan/aoshima.jpg" alt="아오시마 신사" loading="lazy" width="800" height="1067"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>青島神社</b><small>섬 전체가 신사 · 미야자키</small></span><span class="z tour">시가이아 34분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>34분</b>(24.1km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>08:00~17:30</b> · 입장 무료 · 주차 ¥500</span></div>
+          <div class="eat-line"><span class="k">소요</span><span class="v">1시간 · 일출·日向灘 파도 · 아오시마 온천 족욕</span></div>
+          <p class="eat-tip">1/23(토) 라운드 뒤 오후 · 신사 앞 ‘온센’ 족욕이 무료</p>
+        </div>
+      </article>
+
+      <article class="tour">
+        <div class="eat-thumb"><div class="noimg">🌃</div></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>西橘通り</b><small>미야자키 번화가 · 이자카야·바</small></span><span class="z tour">시가이아 27분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>27분</b>(9.4km) · 橘通西 일대</span></div>
+          <div class="eat-line"><span class="k">시간</span><span class="v">18:00~24:00경 · 가게마다 다름</span></div>
+          <div class="eat-line"><span class="k">먹거리</span><span class="v">지토리 모모야키 · 카라멘 · 야키니쿠 · 하이볼</span></div>
+          <p class="eat-tip">미야자키엔 대형 야시장이 없어 <b>이 거리가 야시장 역할</b> · 8인은 2팀으로</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="callout warn">
+      <svg class="ic"><use href="#i-warn"></use></svg>
+      <div><b>1월 관광 주의</b><p>오키나와 바다 액티비티(슈노켈·체험다이빙)는 대부분 <b>3~11월</b> 운영이라 1월엔 사실상 없습니다. 해중공원 글라스보트는 겨울에도 하지만 <b>파도에 따라 운휴</b>합니다. 미야자키는 일조 193시간으로 맑지만 아침 최저가 <b>2.8~3.0°</b>라, 오전 관광은 9시 이후에 잡으세요.</p></div>
+    </div>
+  </section>
+
+  <!-- 05 ─────────────────────────────── -->
   <section class="sec" id="cost">
     <div class="sec-head">
-      <div><div class="kicker">02 · BUDGET</div><h2>비용 시뮬레이터</h2></div>
+      <div><div class="kicker">05 · BUDGET</div><h2>비용 시뮬레이터</h2></div>
       <div class="sec-note">1인 예상<br>100엔 = 950원</div>
     </div>
 
@@ -536,10 +1083,10 @@
     </details>
   </section>
 
-  <!-- 03 ─────────────────────────────── -->
+  <!-- 06 ─────────────────────────────── -->
   <section class="sec" id="schedule">
     <div class="sec-head">
-      <div><div class="kicker">03 · ITINERARY</div><h2>Day 1–3 일정</h2></div>
+      <div><div class="kicker">06 · ITINERARY</div><h2>Day 1–3 일정</h2></div>
       <div class="sec-note">티오프·이동은<br>예시 동선</div>
     </div>
 
@@ -558,10 +1105,10 @@
     <div id="timeline"></div>
   </section>
 
-  <!-- 04 ─────────────────────────────── -->
+  <!-- 07 ─────────────────────────────── -->
   <section class="sec" id="share">
     <div class="sec-head">
-      <div><div class="kicker">04 · SHARE</div><h2>동반자에게 보내기</h2></div>
+      <div><div class="kicker">07 · SHARE</div><h2>동반자에게 보내기</h2></div>
       <div class="sec-note">카카오톡<br>붙여넣기용</div>
     </div>
 
@@ -592,11 +1139,22 @@
         <li>날씨: 1월 평년값(최고/최저, 일조시간, 강수일).</li>
         <li>1인 총액은 항공·숙소·골프·기타(식사·이동·카트·입욕세·예비비)의 추정 합계이며, 8인 총액은 단순 ×8입니다.</li>
         <li>패키지 상품은 여행사별 포함 항목과 티오프가 달라 총액만 비교하세요.</li>
+        <li>숙소·골프장·맛집·마트 정보는 2026-12-03 구글 지도와 각 시설 공식 표기를 기준으로 정리했습니다. 영업시간·휴무·가격은 바뀔 수 있으니 예약 전에 확인하세요.</li>
+        <li>사진: 각 장소의 공개 장소 사진을 2026-12-03 내려받아 800px JPEG로 저장했습니다(images/japan/). 실제 모습과 다를 수 있습니다.</li>
       </ul>
     </details>
     <p style="margin-top:7px">항공·숙소·그린피는 조회 시점과 여행사에 따라 달라집니다. 예약 확정 전 최종 견적을 확인하세요.</p>
   </footer>
 </main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="장소 사진" aria-hidden="true">
+  <div class="lb-box" id="lbBox">
+    <button type="button" class="lb-close" id="lbClose" aria-label="사진 닫기">✕</button>
+    <div class="lb-ld">사진 불러오는 중…</div>
+    <img class="lb-img" id="lbImg" alt="" width="800" height="600">
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1208,6 +1766,59 @@
     if (window.scrollY > 8) tb.classList.add('stuck');
     else tb.classList.remove('stuck');
   }, { passive:true });
+
+  /* ── place photo lightbox ────────────── */
+  var lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
+  var lastPh = null;
+  function openPhoto(el){
+    var src = el.getAttribute('data-img');
+    if (!src) return;
+    lastPh = el;
+    lb.classList.add('open', 'loading');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lb-open');
+    lbImg.setAttribute('alt', el.getAttribute('data-name') || '장소 사진');
+    lbCap.innerHTML = '<b>' + (el.getAttribute('data-name') || '') + '</b>' + (el.getAttribute('data-cap') || '');
+    lbImg.onload = function(){ lb.classList.remove('loading'); };
+    lbImg.onerror = function(){ lb.classList.remove('loading'); lbCap.innerHTML = '<b>사진을 불러오지 못했습니다</b>네트워크 상태를 확인해 주세요.'; };
+    lbImg.src = src;
+    if (lbImg.complete && lbImg.naturalWidth > 0) lb.classList.remove('loading');
+    $('#lbClose').focus();
+  }
+  function closePhoto(){
+    lb.classList.remove('open', 'loading');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lb-open');
+    lbImg.removeAttribute('src');
+    if (lastPh && lastPh.focus) lastPh.focus();
+  }
+  $$('.ph').forEach(function(el){
+    el.addEventListener('click', function(){ openPhoto(el); });
+    el.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar'){ e.preventDefault(); openPhoto(el); }
+    });
+  });
+  $('#lbClose').addEventListener('click', closePhoto);
+  lb.addEventListener('click', function(e){ if (e.target === lb) closePhoto(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && lb.classList.contains('open')) closePhoto();
+  });
+
+  /* ── eat zone filter ─────────────────── */
+  var zoneState = 'all';
+  $$('#eatZones button').forEach(function(b){
+    b.addEventListener('click', function(){
+      zoneState = b.getAttribute('data-zone');
+      $$('#eatZones button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      var shown = 0;
+      $$('#eatGrid .eat-card').forEach(function(c){
+        var on = (zoneState === 'all') || (c.getAttribute('data-zone') === zoneState);
+        c.hidden = !on;
+        if (on) shown++;
+      });
+      $('#eatCnt').textContent = shown + '곳 · 가격은 1인';
+    });
+  });
 
   /* ── init ────────────────────────────── */
   buildOptions();
