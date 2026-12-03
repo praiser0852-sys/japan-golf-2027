@@ -779,6 +779,9 @@
     if (o.region === 'okinawa' && c.origin === 'cjj'){
       deltaEl.textContent += ' · 청주 +' + fmt1(c.shift) + '만';
     }
+    if (o.region === 'miyazaki'){
+      deltaEl.textContent += ' · 1/22~24는 직항';
+    }
 
     var partsDef = [
       { key:'flight', name:'항공', color:'#0E7490' },
