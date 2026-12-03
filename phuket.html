@@ -286,6 +286,88 @@
     .facts{grid-template-columns:1fr}
     h1{font-size:25px}
   }
+  /* ── food · shop · tour cards ────────── */
+  .ph{cursor:zoom-in}
+  .cthumb{position:relative;border-radius:10px;overflow:hidden;background:#EDEAE1;aspect-ratio:16/7;margin:0 0 8px}
+  .cthumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .course.course-link{transition:border-color .2s,box-shadow .2s}
+  .course.course-link:hover{border-color:#C9DACD;box-shadow:0 6px 18px rgba(20,32,25,.07)}
+  .ph:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .zone-chips{display:flex;gap:5px;overflow-x:auto;margin:0 0 10px;padding-bottom:2px;scrollbar-width:none}
+  .zone-chips::-webkit-scrollbar{display:none}
+  .zone-chips button{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;letter-spacing:.01em}
+  .zone-chips button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+  .zone-chips .cnt{font-size:10px;font-weight:700;color:var(--muted);align-self:center;margin-left:auto;padding-left:6px;white-space:nowrap}
+
+  .eat-grid{display:grid;gap:9px}
+  @media(min-width:620px){.eat-grid{grid-template-columns:1fr 1fr}}
+  .eat-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+  .eat-card[hidden]{display:none}
+  .eat-thumb{position:relative;aspect-ratio:16/9;background:#EDEAE1;overflow:hidden}
+  .eat-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+  .eat-card:hover .eat-thumb img{transform:scale(1.03)}
+  .cam{position:absolute;right:7px;bottom:7px;font-size:9.5px;font-weight:800;color:#fff;background:rgba(8,30,26,.68);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 8px;letter-spacing:.01em}
+  .eat-b{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+  .eat-h{display:flex;align-items:flex-start;justify-content:space-between;gap:7px}
+  .eat-h .nm{min-width:0}
+  .eat-h b{font-size:13px;line-height:1.3;letter-spacing:-.01em;display:block}
+  .eat-h small{display:block;font-size:9.5px;color:var(--muted);font-weight:600;margin-top:1px;line-height:1.35}
+  .z{flex:0 0 auto;font-size:9px;font-weight:800;border-radius:999px;padding:2px 7px;white-space:nowrap;line-height:1.6}
+  .z.stay{background:var(--green-soft);color:var(--green)}
+  .z.phang{background:#F2ECFA;color:#5B3E96}
+  .z.air{background:var(--a-soft);color:var(--a-deep)}
+  .z.mkt{background:#FDF0E1;color:#A84A08}
+  .z.night{background:#EFEAFB;color:#4C3A8A}
+  .z.tour{background:var(--gold-soft);color:var(--gold-deep)}
+  .rate{font-size:9.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+  .eat-line{font-size:11px;color:var(--ink2);line-height:1.55;display:flex;gap:5px;align-items:flex-start}
+  .eat-line .k{flex:0 0 44px;font-size:9px;font-weight:800;color:var(--muted);padding-top:2px;letter-spacing:.03em}
+  .eat-line .v{flex:1;min-width:0}
+  .eat-line .v b{color:var(--ink);font-weight:800}
+  .eat-tip{margin-top:auto;padding-top:6px;border-top:1px dashed var(--line2);font-size:10.5px;color:var(--gold-deep);font-weight:700;line-height:1.5}
+  .sub-h{display:flex;align-items:baseline;gap:7px;margin:18px 0 9px;flex-wrap:wrap}
+  .sub-h b{font-size:14px;font-weight:800;letter-spacing:-.01em}
+  .sub-h span{font-size:10px;color:var(--muted);font-weight:600}
+  .sub-h .ic{color:var(--gold-deep);align-self:center}
+
+  /* shops */
+  .shop-grid{display:grid;gap:7px}
+  @media(min-width:620px){.shop-grid{grid-template-columns:1fr 1fr}}
+  .shop{display:grid;grid-template-columns:76px 1fr;gap:9px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;align-items:stretch;min-width:0}
+  .shop .th{position:relative;border-radius:9px;overflow:hidden;background:#EDEAE1;min-height:66px}
+  .shop .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .shop .th .noimg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:17px;color:#B9B2A2}
+  .shop-b{min-width:0;display:flex;flex-direction:column;gap:2px}
+  .shop-b b{font-size:12px;letter-spacing:-.01em;line-height:1.3}
+  .shop-b .m{font-size:10px;color:var(--muted);font-weight:700}
+  .shop-b p{font-size:10.5px;color:var(--ink2);line-height:1.5;margin-top:1px}
+
+  /* tours */
+  .tour-grid{display:grid;gap:9px}
+  @media(min-width:620px){.tour-grid{grid-template-columns:1fr 1fr}}
+  .tour{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+  .tour .eat-b{gap:5px}
+  .tour .price{display:flex;align-items:baseline;gap:4px;margin-top:2px}
+  .tour .price b{font-size:15px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .tour .price span{font-size:10px;color:var(--muted);font-weight:700}
+  .tour .price em{font-style:normal;font-size:10.5px;color:var(--b-deep);font-weight:800;margin-left:auto}
+  .tour .badge-row{display:flex;flex-wrap:wrap;gap:3px;margin-top:1px}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(4,16,14,.9);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+  .lb.open{display:flex}
+  .lb-box{position:relative;width:100%;max-width:820px;max-height:92vh;display:flex;flex-direction:column;background:#07110F;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+  .lb-img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain;background:#07110F}
+  .lb-cap{padding:9px 44px 10px 12px;color:#DCE6E1;font-size:11px;line-height:1.5;background:#07110F}
+  .lb-cap b{display:block;color:#fff;font-size:12.5px;margin-bottom:1px}
+  .lb-close{position:absolute;top:7px;right:7px;width:32px;height:32px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:16px;line-height:1;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.28)}
+  .lb-close:hover{background:rgba(0,0,0,.8)}
+  .lb-ld{position:absolute;left:0;right:0;top:0;bottom:0;display:none;align-items:center;justify-content:center;color:#9FB2AC;font-size:11px;letter-spacing:.02em}
+  .lb.loading .lb-ld{display:flex}
+  .lb.loading .lb-img{opacity:.25}
+  body.lb-open{overflow:hidden}
+  .ph-hint{font-size:10px;color:var(--muted);margin-top:6px;line-height:1.5}
+
 </style>
 </head>
 <body>
@@ -350,7 +432,7 @@
       </button>
     </div>
     <nav class="jump" aria-label="구역 이동">
-      <a href="#compare">한눈에</a><a href="#stay">숙소·골프</a><a href="#cost">비용</a><a href="#schedule">일정</a><a href="#share">공유</a>
+      <a href="#compare">한눈에</a><a href="#stay">숙소·골프</a><a href="#eat">맛집·마트</a><a href="#tours">투어·야시장</a><a href="#cost">비용</a><a href="#schedule">일정</a><a href="#share">공유</a>
     </nav>
   </div>
 </div>
@@ -535,7 +617,8 @@
       <div class="sec-note">마이카오 기준<br>차로 이동 시간</div>
     </div>
 
-    <div class="villa">
+    <div class="villa ph" tabindex="0" role="button" aria-label="아난타라 마이카오 풀빌라 사진 보기" data-img="images/phuket/anantara.jpg" data-name="아난타라 베이케이션 클럽 마이카오 푸켓" data-cap="3베드룸 인터커넥팅 풀빌라 435㎡ · 최대 8성인 · 프라이빗 풀">
+      <div class="cthumb"><img src="images/phuket/anantara.jpg" alt="아난타라 베이케이션 클럽 마이카오 풀빌라" loading="lazy" width="800" height="564"><span class="cam">📷 사진 보기</span></div>
       <div class="villa-top">
         <span class="ico">🏝️</span>
         <div>
@@ -559,15 +642,18 @@
     </div>
 
     <div class="courses">
-      <div class="course">
+      <div class="course ph course-link" tabindex="0" role="button" aria-label="아쿠엘라 골프 & 컨트리클럽 사진 보기" data-img="images/phuket/aquella.jpg" data-name="아쿠엘라 골프 & 컨트리클럽" data-cap="팡응아 타이무앙 · 18홀 파72 7,018야드 · 숙소에서 차로 35분">
+        <div class="cthumb"><img src="images/phuket/aquella.jpg" alt="아쿠엘라 골프 & 컨트리클럽" loading="lazy" width="800" height="500"><span class="cam">📷 사진 보기</span></div>
         <div class="course-h"><b>아쿠엘라 골프 &amp; 컨트리클럽</b><span>1/23(토) · 차로 35분</span></div>
         <p>공항을 지나 팡응아 타이무앙으로 올라간 <b>2.5km 해변을 낀 링크스형 코스</b>. 18홀 파72 7,018야드, 퍼시픽코스트디자인 설계로 카수아리나 소나무와 갯벌 수로가 홀마다 걸립니다. 시그니처 11번 파3는 <b>안다만해를 정면으로 보고 치는 홀</b>입니다. 클럽하우스(The Approach)·연습장·미니 퍼팅코스가 좋아 라운드 전후로 시간을 두기 좋습니다. 31.9km · 약 33~35분.</p>
       </div>
-      <div class="course">
+      <div class="course ph course-link" tabindex="0" role="button" aria-label="블루캐년 CC 레이크스 사진 보기" data-img="images/phuket/bluecanyon.jpg" data-name="블루캐년 CC 레이크스" data-cap="마이카오 · 18홀 파72 7,129야드 · 공항 12분">
+        <div class="cthumb"><img src="images/phuket/bluecanyon.jpg" alt="블루캐년 CC 레이크스" loading="lazy" width="800" height="500"><span class="cam">📷 사진 보기</span></div>
         <div class="course-h"><b>블루캐년 CC · 레이크스</b><span>1/25(월) · 차로 20분</span></div>
         <p>숙소에서 가장 가까운 36홀 클럽의 레이크스 코스. 요시카즈 카토 설계(1999)의 18홀 파72 7,129야드로 <b>18홀 중 17홀에 워터해저드</b>가 걸린 물의 코스입니다. 페어웨이가 넓고 그린이 커 8인 단체 라운드에 무난하고, 마무리 18번 파4는 ‘아시아 최고 파4’로 꼽힌 홀입니다. <b>공항까지 12분</b>이라 귀국일 라운드에 가장 안전한 선택입니다. 17.9km · 약 21분.</p>
       </div>
-      <div class="course">
+      <div class="course ph course-link" tabindex="0" role="button" aria-label="카타통 골프 리조트 & 스파 사진 보기" data-img="images/phuket/katathong.jpg" data-name="카타통 골프 리조트 & 스파" data-cap="팡응아 므앙 계곡 · 18홀 파72 6,837야드 · 숙소에서 차로 70분">
+        <div class="cthumb"><img src="images/phuket/katathong.jpg" alt="카타통 골프 리조트 & 스파" loading="lazy" width="800" height="500"><span class="cam">📷 사진 보기</span></div>
         <div class="course-h"><b>카타통 골프 리조트 &amp; 스파</b><span class="warn">차로 1시간 10분</span></div>
         <p>팡응아 므앙의 계곡(‘Valley of Dreams’)에 앉은 18홀 파72 6,837야드. 옛 주석 광산 지형을 살려 <b>계곡·폭포·시냇물이 홀마다 걸리고</b>, 페어웨이는 좁고 기복이 커 정확한 샷을 요구합니다. 시그니처 10번 파3는 215야드 섬 그린이고 카트가 필수입니다. 67.5km · 약 68분으로 <b>하루를 통째로 쓰는 원정 코스</b>입니다.</p>
       </div>
@@ -579,9 +665,340 @@
   </section>
 
   <!-- 03 ─────────────────────────────── -->
+  <section class="sec" id="eat">
+    <div class="sec-head">
+      <div><div class="kicker">03 · EAT &amp; SHOP</div><h2>동선별 가성비 맛집 · 마트</h2></div>
+      <div class="sec-note">2026-12-03 조회<br>아난타라 마이카오 출발</div>
+    </div>
+
+    <div class="take">
+      <svg class="ic"><use href="#i-food"></use></svg>
+      <div>아래 가격은 <b>1인 기준</b>입니다. 8인이면 ×8 — 1인 ฿400이면 8인 ฿3,200(약 12.5만 원)입니다. 현지 식당은 1인 <b>฿200~650(8천~2.5만 원)</b>으로 끊깁니다. 카드를 <b>누르면 실제 장소 사진</b>이 뜨고, 위 버튼으로 동선만 골라 볼 수 있습니다. 영업시간은 2026-12-03 구글 기준이니 <b>휴무 요일</b>을 꼭 확인하세요. 8인은 큰 테이블이 많지 않아 <b>12시 전 점심, 18시 전 저녁</b>이나 전화 예약이 안전합니다.</div>
+    </div>
+
+    <div class="zone-chips" id="eatZones" role="group" aria-label="동선 필터">
+      <button type="button" data-zone="all" aria-pressed="true">전체 12</button>
+      <button type="button" data-zone="stay" aria-pressed="false">숙소 주변 4</button>
+      <button type="button" data-zone="phang" aria-pressed="false">아쿠엘라·팡응아 4</button>
+      <button type="button" data-zone="air" aria-pressed="false">블루캐년·공항 4</button>
+      <span class="cnt" id="eatCnt">12곳 · 가격은 1인</span>
+    </div>
+
+    <div class="eat-grid" id="eatGrid">
+
+      <article class="eat-card ph" data-zone="stay" tabindex="0" role="button" aria-label="JJ's Bar and Food 사진 보기" data-img="images/phuket/jjs.jpg" data-name="JJ's Bar and Food" data-cap="마이카오 해변 · 마리오트 뒤편 · 구글 4.7(483) · 11:00~22:00">
+        <div class="eat-thumb"><img src="images/phuket/jjs.jpg" alt="JJ's Bar and Food, 마이카오" loading="lazy" width="800" height="450"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>JJ's Bar and Food</b><small>현지 가정식 · 마이카오</small></span><span class="z stay">숙소 4분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>4분</b>(1.5km) · 도보 19분</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">매일 <b>11:00~22:00</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">똠얌꿍 ฿150 · 그린커리 ฿150 · 마사만 ฿150</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 약 ฿500</b> (약 2.0만 원) · 접시 ฿100~170</span></div>
+          <p class="eat-tip">현금만 · 가족 운영 · 8인은 전화 예약 권장</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="stay" tabindex="0" role="button" aria-label="Mai Khao Local Seafood 사진 보기" data-img="images/phuket/maikhao-local.jpg" data-name="Mai Khao Local Seafood Restaurant" data-cap="마이카오 · 구글 4.6(227) · 11:00~22:00, 화 휴무">
+        <div class="eat-thumb"><img src="images/phuket/maikhao-local.jpg" alt="Mai Khao Local Seafood Restaurant" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>Mai Khao Local Seafood</b><small>해산물 · 태국식 · 마이카오</small></span><span class="z stay">숙소 4분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>4분</b>(1.3km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>11:00~22:00</b> · <b>화요일 휴무</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">새우완탕 ฿150 · 팟타이 ฿150 · 그린커리 ฿180</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿400~600</b> (1.6~2.3만 원)</span></div>
+          <p class="eat-tip">8인은 예약 문의 · 1/26(화)에는 문 닫음</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="stay" tabindex="0" role="button" aria-label="Maikhao Beach Restaurant 사진 보기" data-img="images/phuket/maikhao-beach.jpg" data-name="Maikhao Beach Restaurant (ครัวชุมชนบ้านไม้ขาว)" data-cap="마이카오 해변 · 소나무 그늘 · 구글 4.7(615) · 10:30~22:00">
+        <div class="eat-thumb"><img src="images/phuket/maikhao-beach.jpg" alt="Maikhao Beach Restaurant, 마이카오 해변" loading="lazy" width="800" height="1067"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>Maikhao Beach Restaurant</b><small>해변 로컬식당 · 마이카오</small></span><span class="z stay">숙소 16분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>16분</b>(11.9km) · 해변 도로</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">매일 <b>10:30~22:00</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">파드차 ฿180~250 · 카농무크 ฿150 · 오믈렛 ฿100~150</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿300~500</b> (1.2~2.0만 원)</span></div>
+          <p class="eat-tip">바닷가 소나무 그늘 · 해변 산책과 함께</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="stay" tabindex="0" role="button" aria-label="Lay Mai Khao Seafood 사진 보기" data-img="images/phuket/lay-maikhao.jpg" data-name="Lay Mai Khao Seafood Restaurant" data-cap="마이카오 해변 · 르메리디앙 옆 · 구글 4.7(357) · 11:00~22:00">
+        <div class="eat-thumb"><img src="images/phuket/lay-maikhao.jpg" alt="Lay Mai Khao Seafood Restaurant" loading="lazy" width="800" height="450"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>Lay Mai Khao Seafood</b><small>해산물 · 르메리디앙 옆</small></span><span class="z stay">숙소 16분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>16분</b>(11.2km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">매일 <b>11:00~22:00</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">똠얌꿍 ฿180 · 팟타이 ฿150 · 노란커리 크랩</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 약 ฿500</b> (약 2.0만 원) · 해산물은 시가</span></div>
+          <p class="eat-tip">바닷가 테이블 · 8인은 일찍 가거나 예약</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="phang" tabindex="0" role="button" aria-label="Raan Baan Ruean Mai 사진 보기" data-img="images/phuket/raanbaan.jpg" data-name="Raan Baan Ruean Mai (쿤끌로이)" data-cap="쿤끌로이 · 미쉐린 선정 · 구글 4.7(173) · 10:00~18:00">
+        <div class="eat-thumb"><img src="images/phuket/raanbaan.jpg" alt="Raan Baan Ruean Mai, 쿤끌로이" loading="lazy" width="800" height="1067"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>Raan Baan Ruean Mai</b><small>해산물 · 쿤끌로이 · 미쉐린 선정</small></span><span class="z phang">아쿠엘라 17분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">아쿠엘라 <b>17분</b>(18.1km) · 숙소 20분 · <b>귀환길</b></span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">매일 <b>10:00~18:00</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">노란커리 크랩 · 간장 찜 농어 · 새우 케이크</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿200~400</b> (8천~1.6만 원)</span></div>
+          <p class="eat-tip">25년 된 집밥집 · 현금만 · 주차·예약 가능</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="phang" tabindex="0" role="button" aria-label="The Sea Light Cafe 사진 보기" data-img="images/phuket/sealight.jpg" data-name="The Sea Light Cafe and Restaurant (나타이)" data-cap="나타이 해변 · 구글 4.7(174) · 10:00~19:00, 월 휴무">
+        <div class="eat-thumb"><img src="images/phuket/sealight.jpg" alt="The Sea Light Cafe and Restaurant" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>The Sea Light Cafe</b><small>해변 카페+태국식 · 나타이</small></span><span class="z phang">아쿠엘라 9분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">아쿠엘라 <b>9분</b>(4.8km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>10:00~19:00</b> · <b>월요일 휴무</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">게·생선 요리 · 커피 · 해변 가즈보</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿200~400</b> (8천~1.6만 원)</span></div>
+          <p class="eat-tip">라운드 후 늦은 점심에 좋음 · 19:00 마감</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="phang" tabindex="0" role="button" aria-label="Yod Suriya Seafood 사진 보기" data-img="images/phuket/yodsuriya.jpg" data-name="Yod Suriya Seafood (나토이)" data-cap="나토이 · 구글 4.8(309) · 10:30~21:00, 월 휴무">
+        <div class="eat-thumb"><img src="images/phuket/yodsuriya.jpg" alt="Yod Suriya Seafood" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>Yod Suriya Seafood</b><small>어부 부부 해산물 · 나토이</small></span><span class="z phang">아쿠엘라 17분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">아쿠엘라 <b>17분</b>(10.0km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>10:30~21:00</b> · <b>월요일 휴무</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">소프트쉘크랩 · 타이거새우 BBQ · 농어 레몬찜</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿200~400</b> · 큰 해산물은 ฿800~1,000</span></div>
+          <p class="eat-tip">테라스·예약 가능 · 라운드 전 점심(10:30~)</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="phang" tabindex="0" role="button" aria-label="Kubkhaomae Phangnga 사진 보기" data-img="images/phuket/kubkhaomae.jpg" data-name="กับข้าวแม่ Kubkhaomae (팡응아 시내)" data-cap="팡응아 시내 · 구글 4.6(309) · 10:00~20:00, 화 휴무">
+        <div class="eat-thumb"><img src="images/phuket/kubkhaomae.jpg" alt="กับข้าวแม่ Kubkhaomae Phangnga" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>กับข้าวแม่ Kubkhaomae</b><small>남부식 · 팡응아 시내(카타통 방면)</small></span><span class="z phang">카타통 16분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">카타통 <b>16분</b>(13.5km) · 숙소 56분</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>10:00~20:00</b> · <b>화요일 휴무</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">돼지갈비 향신료 볶음 ฿190 · 똠얌꿍 ฿200 · 볶음밥 ฿70~90</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿250~500</b> (1.0~2.0만 원)</span></div>
+          <p class="eat-tip">81~150석 · 강변 정원 · 카타통 라운드 후 저녁</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="air" tabindex="0" role="button" aria-label="Heng Heng Heng 사진 보기" data-img="images/phuket/hengheng.jpg" data-name="Heng Heng Heng Restaurant (나이양)" data-cap="나이양 · 공항 4분 · 구글 4.6(1,238) · 10:00~20:30">
+        <div class="eat-thumb"><img src="images/phuket/hengheng.jpg" alt="Heng Heng Heng Restaurant" loading="lazy" width="800" height="450"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>Heng Heng Heng</b><small>공항 옆 로컬식당 · 나이양</small></span><span class="z air">공항 4분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">블루캐년 <b>12분</b>(6.2km) · 공항 <b>4분</b>(2.0km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">매일 <b>10:00~20:30</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">새우 팟타이 ฿80 · 바질 해산물 ฿150 · 똠얌 ฿100~</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿200~400</b> (8천~1.6만 원) · 접시 ฿60~150</span></div>
+          <p class="eat-tip">도로변 주차 · 귀국일 저녁에 가장 실용적</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="air" tabindex="0" role="button" aria-label="Kiaw Food Shack 사진 보기" data-img="images/phuket/kiaw.jpg" data-name="Kiaw Food Shack (나이양 해변)" data-cap="나이양 해변 · 구글 4.8(284) · 10:00~21:00">
+        <div class="eat-thumb"><img src="images/phuket/kiaw.jpg" alt="Kiaw Food Shack, 나이양 해변" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>Kiaw Food Shack</b><small>해변 슈랙 · 나이양</small></span><span class="z air">공항 14분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">블루캐년 <b>20분</b>(12.3km) · 공항 <b>14분</b>(6.4km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">매일 <b>10:00~21:00</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">파인애플 볶음밥 ฿180~250 · 팟타이 ฿150~200 · 닭날개</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿200~400</b> (8천~1.6만 원)</span></div>
+          <p class="eat-tip">현금만 · 모래 위 테이블 · 마리오트 옆 해변길</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="air" tabindex="0" role="button" aria-label="Phen's Restaurant 사진 보기" data-img="images/phuket/phens.jpg" data-name="Phen's Restaurant Bar & Coffee (나이양)" data-cap="나이양 해변 · 구글 4.3(1,289) · 09:00~22:00">
+        <div class="eat-thumb"><img src="images/phuket/phens.jpg" alt="Phen's Restaurant Bar & Coffee" loading="lazy" width="800" height="533"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>Phen's Restaurant</b><small>해변 식당·바 · 나이양</small></span><span class="z air">공항 9분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">블루캐년 <b>16분</b>(8.0km) · 공항 <b>9분</b>(3.8km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">매일 <b>09:00~22:00</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">카슈넛 치킨 ฿180 · 옐로누들 ฿130 · 쏨땀 ฿120</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 약 ฿650</b> (약 2.5만 원) · 메뉴 ฿110~480</span></div>
+          <p class="eat-tip">노을 보며 저녁 · 해변 테이블은 일찍</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="air" tabindex="0" role="button" aria-label="RIM TA LAY Seafood 사진 보기" data-img="images/phuket/rimtalay.jpg" data-name="RIM TA LAY Seafood Nai Yang Beach" data-cap="나이양 해변 · 구글 4.5(169) · 10:00~22:00">
+        <div class="eat-thumb"><img src="images/phuket/rimtalay.jpg" alt="RIM TA LAY Seafood Nai Yang Beach" loading="lazy" width="800" height="800"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>RIM TA LAY Seafood</b><small>해산물 · 나이양 해변</small></span><span class="z air">공항 9분</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">블루캐년 <b>17분</b>(10.0km) · 공항 <b>9분</b>(4.1km)</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">매일 <b>10:00~22:00</b></span></div>
+          <div class="eat-line"><span class="k">추천</span><span class="v">똠얌꿍 ฿140 · 볶음밥 ฿80~140 · 타이거새우(시가)</span></div>
+          <div class="eat-line"><span class="k">가격</span><span class="v"><b>1인 ฿400~650</b> (1.6~2.5만 원)</span></div>
+          <p class="eat-tip">해변 테이블 · 새우는 ㎏ 시가라 주문 전 확인</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="sub-h"><svg class="ic"><use href="#i-cart"></use></svg><b>장보기 마트</b><span>8인 3~4일 취사 + 주류·음료·과일</span></div>
+
+    <div class="shop-grid">
+      <div class="shop ph" tabindex="0" role="button" aria-label="Turtle Mart 사진 보기" data-img="images/phuket/turtle-mart.jpg" data-name="Turtle Mart (Turtle Village)" data-cap="마이카오 · 도보 6분 · 08:30~21:30">
+        <div class="th"><img src="images/phuket/turtle-mart.jpg" alt="Turtle Mart, 마이카오" loading="lazy" width="800" height="1422"></div>
+        <div class="shop-b"><b>Turtle Mart</b><div class="m">도보 6분(0.4km) · 08:30~21:30</div><p>가장 가까운 슈퍼. 물·얼음·맥주·와인·유제품·과일·간단 식재료. 8인 3일치는 규모가 작음.</p></div>
+      </div>
+      <div class="shop" >
+        <div class="th"><div class="noimg">🏪</div></div>
+        <div class="shop-b"><b>7-Eleven 마이카오</b><div class="m">도보 5분(0.4km) · 24시간</div><p>첫날 22:40 도착 후 물·얼음·맥주·간식. Turtle Mart는 21:30에 닫아 이 시간엔 여기만.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="Super Cheap Naiyang 사진 보기" data-img="images/phuket/supercheap.jpg" data-name="Super Cheap Naiyang" data-cap="나이양 · 차 21분 · 24시간(일 06:00~23:00)">
+        <div class="th"><img src="images/phuket/supercheap.jpg" alt="Super Cheap Naiyang" loading="lazy" width="800" height="1067"></div>
+        <div class="shop-b"><b>Super Cheap Naiyang</b><div class="m">차 21분(17.1km) · 24시간</div><p>창고형 할인마트. 신선 채소·과일·해산물·육류·주류·생필품이 싸고 종류가 많음. 냉방 없고 현금 위주.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="Nai Yang 신선시장 사진 보기" data-img="images/phuket/naiyang-market.jpg" data-name="Nai Yang Fresh Market" data-cap="나이양 · 차 23분 · 16:00~19:00(목 12:00~)">
+        <div class="th"><img src="images/phuket/naiyang-market.jpg" alt="Nai Yang 신선시장" loading="lazy" width="800" height="450"></div>
+        <div class="shop-b"><b>Nai Yang 신선시장</b><div class="m">차 23분(19.7km) · 16:00~19:00</div><p>해산물·육류·과일·채소를 가장 싸게. 저녁 장보기용. 목요일은 12:00부터.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="Lotus's Thalang 사진 보기" data-img="images/phuket/lotuss.jpg" data-name="Lotus's Thalang" data-cap="탈랑 · 차 32분 · 08:00~22:00">
+        <div class="th"><img src="images/phuket/lotuss.jpg" alt="Lotus's Thalang" loading="lazy" width="800" height="600"></div>
+        <div class="shop-b"><b>Lotus's Thalang</b><div class="m">차 32분(23.9km) · 08:00~22:00</div><p>대형 하이퍼마켓+푸드코트. 태국 기본 식료품·생필품이 저렴하고 주차 넉넉. 수입식품은 적음.</p></div>
+      </div>
+      <div class="shop ph" tabindex="0" role="button" aria-label="Makro Thalang 사진 보기" data-img="images/phuket/makro.jpg" data-name="Makro Thalang" data-cap="탈랑 · 차 34분 · 06:00~22:00">
+        <div class="th"><img src="images/phuket/makro.jpg" alt="Makro Thalang" loading="lazy" width="800" height="600"></div>
+        <div class="shop-b"><b>Makro Thalang</b><div class="m">차 34분(25.4km) · 06:00~22:00</div><p>도매 창고형. 쌀·기름·물·주류를 대용량으로. 무료 회원카드(여권) 필요. Lotus's 바로 맞은편.</p></div>
+      </div>
+      <div class="shop">
+        <div class="th"><div class="noimg">🛒</div></div>
+        <div class="shop-b"><b>Villa Market (Boat Avenue)</b><div class="m">차 42분(28.4km) · 08:00~22:00</div><p>수입식품·치즈·델리·양고기. 품질은 좋지만 가장 비쌈. 필요한 품목만.</p></div>
+      </div>
+    </div>
+
+    <div class="callout info">
+      <svg class="ic"><use href="#i-shop"></use></svg>
+      <div><b>8인 장보기 요령</b><p>첫날 밤은 7-Eleven으로 물·얼음만 사고, <b>1/24(일) 오전에 Super Cheap Naiyang(21분)에서 한 번에</b> 사는 게 동선상 가장 효율적입니다. 쌀·기름·생수·주류를 대량으로 사려면 <b>Makro 탈랑(34분)</b>이 더 싸고, 채소·해산물은 <b>나이양 신선시장(16~19시)</b>이 가장 쌉니다. 아이스박스와 현금을 챙기세요.</p></div>
+    </div>
+  </section>
+
+  <!-- 04 ─────────────────────────────── -->
+  <section class="sec" id="tours">
+    <div class="sec-head">
+      <div><div class="kicker">04 · TOURS &amp; MARKETS</div><h2>섬 투어와 야시장</h2></div>
+      <div class="sec-note">자유일 1/24(일)<br>4박은 1/26(화) 추가</div>
+    </div>
+
+    <div class="take">
+      <svg class="ic"><use href="#i-wave"></use></svg>
+      <div>1월은 <b>시밀란 개장 시즌(10/15~5/15)</b>이고 건기라 바다가 가장 맑습니다. 아난타라 마이카오는 <b>탭라무 부두까지 차로 55분</b>이라 푸켓 남부 숙소(2시간)보다 유리합니다. 아래 투어 비용은 <b>기본 총액 167.5만/185.0만 원에 포함되지 않은 선택 옵션</b>입니다.</div>
+    </div>
+
+    <div class="tour-grid">
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="시밀란 제도 사진 보기" data-img="images/phuket/similan.jpg" data-name="시밀란 제도 스피드보트 데이투어" data-cap="시밀란 제도 · 2026-27 시즌 10/15~5/15 · 스피드보트 약 1시간 10분">
+        <div class="eat-thumb"><img src="images/phuket/similan.jpg" alt="시밀란 제도" loading="lazy" width="800" height="1067"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>시밀란 제도 데이투어</b><small>스피드보트 · 스노클링 4개 섬 · 1일</small></span><span class="z tour">1/24 추천</span></div>
+          <div class="eat-line"><span class="k">기간</span><span class="v"><b>2026-10-15~2027-05-15</b> 매일 · 건기 베스트</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">숙소 픽업 <b>07:00~07:45</b>(마이카오 무료) · 탭라무 부두 55분 / 사라신 부두 10분</span></div>
+          <div class="eat-line"><span class="k">일정</span><span class="v">08:00 출항 → 16:00 부두 복귀 → 숙소 <b>17:00~17:30</b></span></div>
+          <div class="eat-line"><span class="k">포함</span><span class="v">픽업·점심·스노클링 장비·<b>국립공원 입장료 ฿500</b></span></div>
+          <div class="price"><b>฿3,500~4,500</b><span>/인</span><em>8인 109~140만 원</em></div>
+          <p class="eat-tip">여권 사본 필요 · 일일 입장 인원 제한 → 미리 예약 · 배 멀미약 준비</p>
+        </div>
+      </article>
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="팡응아만 사진 보기" data-img="images/phuket/jamesbond.jpg" data-name="팡응아만 프라이빗 보트 (제임스본드섬)" data-cap="팡응아만 코탑(제임스본드섬) · 롱테일 보트 8인 프라이빗">
+        <div class="eat-thumb"><img src="images/phuket/jamesbond.jpg" alt="팡응아만 제임스본드섬" loading="lazy" width="720" height="844"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>팡응아만 프라이빗 보트</b><small>제임스본드섬·코팡안·홍섬 · 8인 전용</small></span><span class="z tour">8인 적합</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">숙소 → 팡응아 부두 <b>약 46분</b> · 픽업 08:00 또는 12:30</span></div>
+          <div class="eat-line"><span class="k">일정</span><span class="v">약 <b>7시간</b>(물 위 3~4시간) · 오전/오후 선택</span></div>
+          <div class="eat-line"><span class="k">비용</span><span class="v">보트 <b>฿14,995</b>(8인까지) + 공원 입장료 ฿300×8 · 점심·픽업 포함</span></div>
+          <div class="price"><b>약 68만 원</b><span>/8인</span><em>1인 약 8.5만 원</em></div>
+          <p class="eat-tip">배 멀미 적고 체력 부담 낮음 · 우리 일정대로 조정 가능</p>
+        </div>
+      </article>
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="피피섬 사진 보기" data-img="images/phuket/phiphi.jpg" data-name="피피섬·마야베이 스피드보트 투어" data-cap="피피섬 마야베이 · 스피드보트 · 왕복 8~11시간">
+        <div class="eat-thumb"><img src="images/phuket/phiphi.jpg" alt="피피섬 마야베이" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>피피·마야베이 투어</b><small>공유 스피드보트 · 스노클링 · 1일</small></span><span class="z tour">비추천(이 동선)</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">픽업 07:00~08:00 · 로열푸켓마리나 <b>45분</b> · 숙소 복귀 17:00~17:30</span></div>
+          <div class="eat-line"><span class="k">포함</span><span class="v">점심·스노클링 · 공원 입장료 <b>฿400 별도</b></span></div>
+          <div class="price"><b>฿2,095~2,990</b><span>/인</span><em>8인 78~106만 원</em></div>
+          <p class="eat-tip">마야베이는 오전부터 붐빔 · 남쪽이라 이동이 김 · 8인은 시밀란이나 팡응아가 유리</p>
+        </div>
+      </article>
+
+      <article class="tour ph" tabindex="0" role="button" aria-label="라차섬 사진 보기" data-img="images/phuket/racha.jpg" data-name="라차섬·코랄섬 스피드보트 투어" data-cap="라차야이섬 · 스피드보트 35~40분 · 가장 가벼운 섬 투어">
+        <div class="eat-thumb"><img src="images/phuket/racha.jpg" alt="라차섬" loading="lazy" width="800" height="534"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>라차·코랄섬 투어</b><small>공유 스피드보트 · 가장 짧은 이동</small></span><span class="z tour">체력 부담 최소</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">픽업 08:00~09:00 · 챌롱 부두 <b>약 85분</b> · 복귀 16:30~17:30</span></div>
+          <div class="eat-line"><span class="k">포함</span><span class="v">점심·스노클링 · 국립공원 입장료 없음</span></div>
+          <div class="price"><b>฿1,150~2,090</b><span>/인</span><em>8인 36~65만 원</em></div>
+          <p class="eat-tip">배 30~40분 · 아이·어르신 동반에 가장 편함</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="callout warn">
+      <svg class="ic"><use href="#i-warn"></use></svg>
+      <div><b>투어 비용은 기본 총액에 넣지 않았습니다</b><p>위 167.5만/185.0만 원은 항공·숙소·골프·렌트·식비만 계산한 값입니다. 투어를 넣으면 <b>8인 기준 시밀란 109~140만 원</b>, 팡응아 프라이빗 68만 원, 라차 36~65만 원이 추가됩니다(1인 4.5~17.5만 원). 자유일은 1/24(일) 하루뿐이라 <b>한 가지 투어만</b> 고르는 것을 권합니다.</p></div>
+    </div>
+
+    <div class="sub-h"><svg class="ic"><use href="#i-shop"></use></svg><b>야시장 · 야간 마켓</b><span>1/22(금)~1/26(화) 실제 요일 기준</span></div>
+
+    <div class="eat-grid">
+
+      <article class="eat-card ph" data-zone="night" tabindex="0" role="button" aria-label="라드야이 선데이 마켓 사진 보기" data-img="images/phuket/lardy.jpg" data-name="라드야이 선데이 워킹스트리트 (푸켓 올드타운)" data-cap="탈랑 로드 · 일요일만 16:00~22:00 · 구글 4.5(2,272)">
+        <div class="eat-thumb"><img src="images/phuket/lardy.jpg" alt="라드야이 선데이 워킹스트리트" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>라드야이 선데이 마켓</b><small>푸켓 올드타운 탈랑 로드</small></span><span class="z night">1/24(일)만</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>일요일만 16:00~22:00</b> (구글 표기 23:00)</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>약 60분</b>(41.4km) · 저녁 교통에 따라 더 걸림</span></div>
+          <div class="eat-line"><span class="k">먹거리</span><span class="v">스트리트 푸드 ฿40~120 · 망고 스티키 라이스 · 꼬치</span></div>
+          <p class="eat-tip">1/24(일) 저녁 저녁식사 대체 가능 · 주차 어려워 차량기사 대기 권장</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="night" tabindex="0" role="button" aria-label="나카 위켄드 마켓 사진 보기" data-img="images/phuket/naka.jpg" data-name="나카 위켄드 마켓 (Naka Weekend Market)" data-cap="위칫 · 토·일 16:00~22:00 · 구글 4.4(12,319)">
+        <div class="eat-thumb"><img src="images/phuket/naka.jpg" alt="나카 위켄드 마켓" loading="lazy" width="800" height="600"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>나카 위켄드 마켓</b><small>푸켓타운 남쪽 · 규모 최대</small></span><span class="z night">1/23·24</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>토·일 16:00~22:00</b></span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>약 60분</b>(42.3km)</span></div>
+          <div class="eat-line"><span class="k">특징</span><span class="v">먹거리·과일·옷·기념품 한 번에 · 현금</span></div>
+          <p class="eat-tip">라드야이와 같은 날 저녁, 하나만 선택 · 주차장 넓음</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="night" tabindex="0" role="button" aria-label="칠바 마켓 사진 보기" data-img="images/phuket/chillva.jpg" data-name="칠바 마켓 (Chillva Market)" data-cap="라차다 · 월~토 17:00~23:00, 일 휴무 · 구글 4.4(10,730)">
+        <div class="eat-thumb"><img src="images/phuket/chillva.jpg" alt="칠바 마켓" loading="lazy" width="800" height="534"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>칠바 마켓</b><small>컨테이너 마켓 · 라이브 밴드</small></span><span class="z night">1/23·26</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v"><b>월~토 17:00~23:00</b> · <b>일요일 휴무</b></span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>약 52분</b>(46.2km)</span></div>
+          <div class="eat-line"><span class="k">특징</span><span class="v">벼룩·패션 노점은 <b>목~토</b>에만 · 밴드 19:00~</span></div>
+          <p class="eat-tip">1/26(화) 4박 마지막 날 저녁에 가능 · 1/25(월)은 귀국일이라 불가</p>
+        </div>
+      </article>
+
+      <article class="eat-card ph" data-zone="night" tabindex="0" role="button" aria-label="나이양 로컬 마켓 사진 보기" data-img="images/phuket/naiyang-market.jpg" data-name="나이양 로컬 마켓" data-cap="나이양 · 구글 매일 16:00~19:00 · 현지 안내 화·목·토·일">
+        <div class="eat-thumb"><img src="images/phuket/naiyang-market.jpg" alt="나이양 로컬 마켓" loading="lazy" width="800" height="450"><span class="cam">📷 사진 보기</span></div>
+        <div class="eat-b">
+          <div class="eat-h"><span class="nm"><b>나이양 로컬 마켓</b><small>숙소에서 가장 가까운 저녁 시장</small></span><span class="z night">1/24·26</span></div>
+          <div class="eat-line"><span class="k">영업</span><span class="v">구글 <b>매일 16:00~19:00</b>(목 12:00~) · 현지 안내는 화·목·토·일</span></div>
+          <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>23분</b>(19.7km) · 왕복 50분</span></div>
+          <div class="eat-line"><span class="k">특징</span><span class="v">꼬치·과일·디저트·해산물 소량 · 관광지 가격 아님</span></div>
+          <p class="eat-tip">요일이 자료마다 달라 <b>당일 호텔에 확인</b> · 19:00에 접음</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="callout info">
+      <svg class="ic"><use href="#i-cal"></use></svg>
+      <div><b>날짜별로 딱 맞는 야시장</b><p><b>1/22(금)</b> 도착 22:40 — 7-Eleven만. <b>1/23(토)</b> 나카 위켄드·칠바. <b>1/24(일)</b> 라드야이 선데이(올드타운) 또는 나카. <b>1/25(월)</b> 23:25 비행 — 없음. <b>1/26(화)</b> 4박이면 칠바(월~토) 또는 나이양 로컬 마켓.</p></div>
+    </div>
+  </section>
+
+  <!-- 05 ─────────────────────────────── -->
   <section class="sec" id="cost">
     <div class="sec-head">
-      <div><div class="kicker">03 · BUDGET</div><h2>비용 시뮬레이터</h2></div>
+      <div><div class="kicker">05 · BUDGET</div><h2>비용 시뮬레이터</h2></div>
       <div class="sec-note">1인 예상<br>1바트 ≈ 39원</div>
     </div>
 
@@ -639,7 +1056,7 @@
   <!-- 04 ─────────────────────────────── -->
   <section class="sec" id="schedule">
     <div class="sec-head">
-      <div><div class="kicker">04 · ITINERARY</div><h2>Day by Day</h2></div>
+      <div><div class="kicker">06 · ITINERARY</div><h2>Day by Day</h2></div>
       <div class="sec-note">티오프·이동은<br>예시 동선</div>
     </div>
 
@@ -659,7 +1076,7 @@
   <!-- 05 ─────────────────────────────── -->
   <section class="sec" id="share">
     <div class="sec-head">
-      <div><div class="kicker">05 · SHARE</div><h2>동반자에게 보내기</h2></div>
+      <div><div class="kicker">07 · SHARE</div><h2>동반자에게 보내기</h2></div>
       <div class="sec-note">카카오톡<br>붙여넣기용</div>
     </div>
 
@@ -690,6 +1107,10 @@
         <li>코스: 아쿠엘라 골프&amp;컨트리클럽(팡응아 타이무앙, 18홀 파72 7,018야드, 퍼시픽코스트디자인, 해변 2.5km) · 블루캐년 CC 레이크스(마이카오, 18홀 파72 7,129야드, 요시카즈 카토 1999, 18홀 중 17홀 워터해저드) · 카타통 골프 리조트&amp;스파(팡응아 므앙, 18홀 파72 6,837야드, 옛 주석광산 지형·계곡·폭포, 카트 필수) — 각 클럽 공식 안내.</li>
         <li>골프장 이동(Google Maps, 2027-01-23 07:30 / 01-25 12:50 조회 · 아난타라 마이카오 풀빌라 출발): 아쿠엘라 31.9km·약 33~35분, 블루캐년 레이크 17.9km·약 21분, 카타통 67.5km·약 68분. 공항까지는 블루캐년 12분, 아쿠엘라 51분, 카타통 86분입니다.</li>
         <li>날씨: 태국 기상청 1991~2020 평년값. 1월 최고 33.0° / 최저 25.0°, 강수 49.9mm·5.6일, 습도 71%. 일조 9~10시간.</li>
+        <li>맛집·마트: 2026-12-03 Google Maps 영업시간·평점과 각 업체 메뉴·가격 페이지 기준. 1인 가격대는 대표 메뉴와 평균 결제액으로 계산했고, 1바트 39원으로 환산했습니다. 휴무일은 요일별로 표기했습니다.</li>
+        <li>투어: 시밀란은 2026-10-15~2027-05-15 개장, 성인 ฿3,500~4,500(공원 입장료 ฿500 포함·마이카오 픽업 무료), 08:00 출항~16:00 부두 복귀. 팡응아 프라이빗 롱테일은 보트 ฿14,995(8인)＋공원료 ฿300/인. 피피 ฿2,095~2,990＋공원료 ฿400, 라차 ฿1,150~2,090(공원료 없음). 업체·시즌에 따라 달라질 수 있습니다.</li>
+        <li>야시장: 라드야이 선데이(일요일 16:00~22:00) · 나카 위켄드(토·일 16:00~22:00) · 칠바(월~토 17:00~23:00, 일 휴무, 벼룩은 목~토) · 나이양 로컬 마켓(구글 표기 매일 16:00~19:00, 현지 안내는 화·목·토·일) — 2026-12-03 확인. 요일·시간은 현장 사정으로 바뀔 수 있습니다.</li>
+        <li>사진: 각 장소의 공개 장소 사진을 2026-12-03 내려받아 800px JPEG로 저장했습니다(images/phuket/). 실제와 다를 수 있습니다.</li>
         <li>식비: 하루 한 끼 숙소 취사 + 외식 2끼 기준 1일 6만(알뜰)·7.5만(표준)·9만(여유) 원. 장보기·클럽하우스 식사·카페 포함 추정입니다.</li>
         <li>렌트: 1인 10만 원(8인 80만 원)은 밴 2대 또는 9인승 밴+승용 1대를 3~5일 빌리는 비용의 추정치입니다.</li>
         <li>1인 총액은 항공·숙소·골프·렌트·식비의 추정 합계이며, 8인 총액은 단순 ×8입니다. 그린피·환율·유류할증료에 따라 달라집니다.</li>
@@ -698,6 +1119,16 @@
     <p style="margin-top:7px">항공·숙소·그린피는 조회 시점과 예약 시점에 따라 달라집니다. 예약 확정 전 최종 견적을 확인하세요.</p>
   </footer>
 </main>
+
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="장소 사진" aria-hidden="true">
+  <div class="lb-box" id="lbBox">
+    <button type="button" class="lb-close" id="lbClose" aria-label="사진 닫기">✕</button>
+    <div class="lb-ld">사진 불러오는 중…</div>
+    <img class="lb-img" id="lbImg" alt="" width="800" height="600">
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -823,7 +1254,7 @@
       { t:'14:00', icon:'clock', kind:'move', title:'인천공항 집결', desc:'8인 체크인 · 골프백 위탁. 직항 국제선은 3시간 전 도착 권장.' },
       { t:OUT_AIR.t, icon:'plane', kind:'flight', title:'인천 → 푸켓', desc:OUT_AIR.d + ' · 21:50 푸켓 도착', tag:'직항 6시간 30분' },
       { t:'21:50', icon:'car', kind:'move', title:'푸켓공항 도착', desc:'입국·수하물(골프백) 수취 후 차량 픽업. 마이카오까지 15km·약 15분.' },
-      { t:'22:20', icon:'car', kind:'move', title:'빌라 이동', desc:'15분. 도중 7-Eleven(24시간)에서 다음 날 아침용 물·간식만.' },
+      { t:'22:20', icon:'car', kind:'move', title:'빌라 이동', desc:'15분. 도중 7-Eleven(도보 5분·24시간)에서 물·얼음·맥주·아침용 간식만. Turtle Mart는 21:30에 닫아 이 시간엔 이용할 수 없습니다.' },
       { t:'22:40', icon:'bed', kind:'', title:'체크인', desc:'아난타라 베이케이션 클럽 3베드룸 풀빌라. 방 배정은 4인 2조 + 1실 2인으로.' },
       { t:'23:10', icon:'food', kind:'food', title:'가볍게 야식', desc:'공항·기내에서 저녁을 해결하고, 빌라에서는 맥주와 과일 정도만.', tag:'첫날은 이동일' }
     ]};
@@ -835,21 +1266,22 @@
       { t:'07:20', icon:'car', kind:'move', title:'아쿠엘라 CC 이동', desc:'차로 약 35분(32km) · 공항을 지나 팡응아 타이무앙 방면으로 북상.' },
       { t:'07:55', icon:'clock', kind:'move', title:'클럽하우스 도착', desc:'연습장·퍼팅 그린에서 30분 워밍업. 캐디 배정 확인.' },
       { t:'08:30', icon:'flag', kind:'golf', title:'아쿠엘라 CC 18홀', desc:'해변 링크스 · 파72 7,018야드 · 8인 4인 2조 · 캐디 1인당 1명 · 카트 이용.', tag:'첫 라운드 · 해변 링크스' },
-      { t:'12:40', icon:'food', kind:'food', title:'클럽하우스 점심', desc:'The Approach 레스토랑. 태국식 + 양식. 8인이면 1인 1.5~2만 원.' },
+      { t:'12:40', icon:'food', kind:'food', title:'점심 · 라운드 후', desc:'The Approach(클럽하우스) 또는 귀환길 17분 Raan Baan Ruean Mai(10:00~18:00 · 미쉐린 선정 · 1인 ฿200~400).' },
       { t:'14:00', icon:'car', kind:'move', title:'빌라 복귀', desc:'약 35분. 1월 낮 최고 33도라 오후 라운드는 피합니다.' },
       { t:'15:00', icon:'bed', kind:'', title:'풀 · 휴식', desc:'풀에서 몸을 풀고 낮잠.' },
-      { t:'16:30', icon:'wave', kind:'move', title:'마이카오 해변 산책', desc:'빌라에서 300m. 일몰은 18:20 전후.' },
+      { t:'16:30', icon:'wave', kind:'move', title:'해변 산책 · Turtle Mart 장보기', desc:'빌라에서 300m. 돌아오는 길에 Turtle Mart(도보 6분·21:30까지)에서 저녁 그릴 재료와 얼음.' },
       { t:'18:30', icon:'pot', kind:'cook', title:'저녁 취사', desc:'빌라 그릴로 씨푸드·스테이크. 술은 마트에서 미리.', tag:'하루 한 끼 취사' }
     ]};
   }
 
   function dayFree(dateStr){
     return { n:3, date:dateStr, sum:'자유일', items:[
-      { t:'08:00', icon:'pot', kind:'cook', title:'취사 아침', desc:'천천히.' },
-      { t:'10:00', icon:'car', kind:'move', title:'푸켓 올드타운 (선택)', desc:'차로 35~40분. 일요일이라 주말 야시장은 없고 카페·상점 위주. 빌라에서 쉬어도 좋습니다.' },
-      { t:'12:30', icon:'food', kind:'food', title:'점심', desc:'올드타운 현지식 또는 리조트.' },
-      { t:'15:00', icon:'bed', kind:'', title:'풀 · 휴식', desc:'이 날을 비워 두는 게 이 일정의 이유입니다.' },
-      { t:'18:00', icon:'food', kind:'food', title:'저녁', desc:'Turtle Village(22:00까지) 또는 마이카오 로컬 식당.' }
+      { t:'08:00', icon:'pot', kind:'cook', title:'취사 아침', desc:'전날 사 둔 재료로 천천히.' },
+      { t:'09:30', icon:'cart', kind:'move', title:'장보기 (8인 2~3일치)', desc:'Super Cheap Naiyang 21분 또는 Lotus’s·Makro 탈랑 32~34분. 쌀·기름·생수·주류는 Makro, 채소·해산물은 나이양 신선시장(16:00~19:00). 아이스박스·현금.' },
+      { t:'12:30', icon:'food', kind:'food', title:'점심', desc:'마이카오 현지식 — JJ’s(차 4분) 또는 Mai Khao Local Seafood(화 휴무).' },
+      { t:'14:00', icon:'bed', kind:'', title:'풀 · 휴식', desc:'이 날을 비워 두는 게 이 일정의 이유입니다. 16:30까지 충전.' },
+      { t:'16:30', icon:'car', kind:'move', title:'라드야이 선데이 마켓 이동', desc:'푸켓 올드타운 탈랑 로드까지 41km·약 60분. 일요일 16:00~22:00에만 서는 야시장.' },
+      { t:'17:30', icon:'food', kind:'food', title:'라드야이에서 저녁', desc:'꼬치·팟타이·망고 스티키 라이스로 저녁 해결. 1인 ฿150~300. 20:30 빌라 복귀.' }
     ]};
   }
 
@@ -861,20 +1293,20 @@
       items = items.concat([
         { t:'11:30', icon:'bed', kind:'', title:'체크아웃 준비', desc:'짐은 프런트에 보관하고 골프백만 차에 싣습니다.' },
         { t:'12:00', icon:'clock', kind:'move', title:'체크아웃', desc:'12:00 마감. 8인 3룸이라 짐 정리에 30분은 잡아 두세요.' },
-        { t:'12:20', icon:'food', kind:'food', title:'점심', desc:'리조트 또는 이동 중 간단히.' },
+        { t:'12:20', icon:'food', kind:'food', title:'점심', desc:'리조트 또는 공항 4분 Heng Heng Heng(10:00~20:30 · 1인 ฿200~400).' },
         { t:'13:00', icon:'car', kind:'move', title:'블루캐년 레이크 이동', desc:'차로 약 20분(18km) · 마이카오 안이라 공항과 같은 방향.' },
         { t:'13:20', icon:'clock', kind:'move', title:'클럽하우스 도착 · 준비', desc:'골프백 하차 · 캐디 배정 · 스코어카드 수령.' },
         { t:'13:40', icon:'flag', kind:'golf', title:'블루캐년 레이크 18홀', desc:'요시카즈 카토 설계 · 18홀 중 17홀에 물이 걸린 레이크스 코스. 월요일 평일 요금.', tag:'둘째 라운드' },
-        { t:'17:40', icon:'food', kind:'food', title:'클럽하우스 저녁', desc:'라운드 후 바로 식사. 비행 6시간 전이라 시간은 넉넉합니다.' },
+        { t:'17:40', icon:'food', kind:'food', title:'클럽하우스 저녁', desc:'라운드 후 바로 식사. 비행 6시간 전이라 넉넉합니다. 공항 9분 Phen’s(22:00까지)·RIM TA LAY도 같은 동선.' },
         { t:'19:30', icon:'car', kind:'move', title:'공항 이동', desc:'블루캐년에서 12분. 골프백 다시 위탁.' }
       ]);
     } else {
       items = items.concat([
         { t:'10:00', icon:'bed', kind:'', title:'풀 · 짐 정리', desc:'오후까지 빌라를 쓰고 12시에 체크아웃. 짐은 프런트 보관.' },
         { t:'12:00', icon:'clock', kind:'move', title:'체크아웃', desc:'수하물 보관 후 리조트 라운지·풀 이용.' },
-        { t:'13:00', icon:'food', kind:'food', title:'점심 · 마사지', desc:'마지막 마사지 1시간. 비행 전에 풀어 두세요.' },
+        { t:'13:00', icon:'food', kind:'food', title:'점심 · 마사지', desc:'마지막 마사지 1시간. 나이양 로컬 마켓(16:00~19:00·차 23분)에서 이른 저녁을 먹어도 좋습니다.' },
         { t:'17:00', icon:'bed', kind:'', title:'샤워 · 정리', desc:'공항 가기 전 샤워실 이용.' },
-        { t:'21:20', icon:'car', kind:'move', title:'공항 이동', desc:'차로 15분. 심야 출발은 카운터가 붐빕니다.' }
+        { t:'21:20', icon:'car', kind:'move', title:'공항 이동', desc:'차로 17분. 저녁은 공항 4분 Heng Heng Heng(20:30 마감)이나 Phen’s(22:00)에서. 심야 카운터는 붐빕니다.' }
       ]);
     }
     items.push({ t:RET_AIR.t, icon:'plane', kind:'flight', title:'푸켓 → 인천', desc:RET_AIR.d, tag:dateStr.indexOf('1/25') === 0 ? '1/26 07:25 도착' : '1/27 07:25 도착' });
@@ -903,9 +1335,9 @@
         { t:'06:40', icon:'pot', kind:'cook', title:'취사 아침', desc:'전날 남은 재료로 간단히.' },
         { t:'07:30', icon:'car', kind:'move', title:'블루캐년 레이크 이동', desc:'차로 약 20분(18km) · 마이카오 안.' },
         { t:'08:10', icon:'flag', kind:'golf', title:'블루캐년 레이크 18홀', desc:'요시카즈 카토 설계 · 물이 걸린 레이크스 코스. 월요일 평일 요금.', tag:'둘째 라운드' },
-        { t:'13:00', icon:'food', kind:'food', title:'클럽하우스 점심', desc:'라운드 후 바로 식사.' },
+        { t:'13:00', icon:'food', kind:'food', title:'클럽하우스 점심', desc:'라운드 후 바로. 블루캐년 12분 Heng Heng Heng(1인 ฿200~400)도 가깝습니다.' },
         { t:'15:00', icon:'bed', kind:'', title:'빌라 복귀 · 태국 마사지', desc:'리조트 스파 또는 빌라 출장 마사지(1시간 ฿500~800).' },
-        { t:'19:00', icon:'food', kind:'food', title:'저녁 외식', desc:'마이카오 씨푸드 또는 Turtle Village 레스토랑.' }
+        { t:'19:00', icon:'food', kind:'food', title:'저녁 외식', desc:'마이카오 씨푸드 — Lay Mai Khao(차 16분) 또는 Maikhao Beach Restaurant.' }
       ]},
       dayDepart('1/26 (화)', false),
       dayArriveHome('1/27 (수)', 6)
@@ -1096,6 +1528,60 @@
     if (window.scrollY > 8) tb.classList.add('stuck');
     else tb.classList.remove('stuck');
   }, { passive:true });
+
+
+  /* ── place photo lightbox ────────────── */
+  var lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
+  var lastPh = null;
+  function openPhoto(el){
+    var src = el.getAttribute('data-img');
+    if (!src) return;
+    lastPh = el;
+    lb.classList.add('open', 'loading');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lb-open');
+    lbImg.setAttribute('alt', el.getAttribute('data-name') || '장소 사진');
+    lbCap.innerHTML = '<b>' + (el.getAttribute('data-name') || '') + '</b>' + (el.getAttribute('data-cap') || '');
+    lbImg.onload = function(){ lb.classList.remove('loading'); };
+    lbImg.onerror = function(){ lb.classList.remove('loading'); lbCap.innerHTML = '<b>사진을 불러오지 못했습니다</b>네트워크 상태를 확인해 주세요.'; };
+    lbImg.src = src;
+    if (lbImg.complete && lbImg.naturalWidth > 0) lb.classList.remove('loading');
+    $('#lbClose').focus();
+  }
+  function closePhoto(){
+    lb.classList.remove('open', 'loading');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lb-open');
+    lbImg.removeAttribute('src');
+    if (lastPh && lastPh.focus) lastPh.focus();
+  }
+  $$('.ph').forEach(function(el){
+    el.addEventListener('click', function(){ openPhoto(el); });
+    el.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar'){ e.preventDefault(); openPhoto(el); }
+    });
+  });
+  $('#lbClose').addEventListener('click', closePhoto);
+  lb.addEventListener('click', function(e){ if (e.target === lb) closePhoto(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && lb.classList.contains('open')) closePhoto();
+  });
+
+  /* ── eat zone filter ─────────────────── */
+  var zoneState = 'all';
+  $$('#eatZones button').forEach(function(b){
+    b.addEventListener('click', function(){
+      zoneState = b.getAttribute('data-zone');
+      $$('#eatZones button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      var shown = 0;
+      $$('#eatGrid .eat-card').forEach(function(c){
+        var on = (zoneState === 'all') || (c.getAttribute('data-zone') === zoneState);
+        c.hidden = !on;
+        if (on) shown++;
+      });
+      $('#eatCnt').textContent = shown + '곳 · 가격은 1인';
+    });
+  });
 
   /* ── init ────────────────────────────── */
   renderAll();
