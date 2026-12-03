@@ -297,6 +297,7 @@
   .zone-chips::-webkit-scrollbar{display:none}
   .zone-chips button{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;letter-spacing:.01em}
   .zone-chips button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+  .zone-cnt{font-size:10px;font-weight:700;color:var(--muted);margin:-4px 0 9px;text-align:right;letter-spacing:.01em}
   .zone-chips .cnt{font-size:10px;font-weight:700;color:var(--muted);align-self:center;margin-left:auto;padding-left:6px;white-space:nowrap}
 
   .eat-grid{display:grid;gap:9px}
@@ -638,7 +639,7 @@
     </div>
     <div class="callout info">
       <svg class="ic"><use href="#i-shop"></use></svg>
-      <div><b>장보기는 마이카오 안에서 1차로 해결</b><p>Turtle Village(10:00~22:00)와 Turtle Mart(08:30~21:30)가 도보 거리이고 7-Eleven은 24시간입니다. 8인 3~4일치 장은 <b>Turtle Mart로는 규모가 작아</b>, 첫날 밤은 7-Eleven으로 최소한만 사고 다음 날 오전 탈랑 방면 마트에서 한 번에 사는 편이 낫습니다(차로 20~30분, 현장 확인 필요).</p></div>
+      <div><b>장보기는 마이카오 안에서 1차로 해결</b><p>Turtle Village(08:00~22:00)와 Turtle Mart(08:30~21:30)가 도보 거리이고 7-Eleven은 24시간입니다. 8인 3~4일치 장은 <b>Turtle Mart로는 규모가 작아</b>, 첫날 밤은 7-Eleven으로 최소한만 사고 1/24(일) 오전에 <b>Super Cheap Naiyang(차 21분)</b>이나 <b>Lotus’s·Makro 탈랑(32~34분)</b>에서 한 번에 사는 편이 낫습니다.</p></div>
     </div>
 
     <div class="courses">
@@ -681,8 +682,8 @@
       <button type="button" data-zone="stay" aria-pressed="false">숙소 주변 4</button>
       <button type="button" data-zone="phang" aria-pressed="false">아쿠엘라·팡응아 4</button>
       <button type="button" data-zone="air" aria-pressed="false">블루캐년·공항 4</button>
-      <span class="cnt" id="eatCnt">12곳 · 가격은 1인</span>
     </div>
+    <p class="zone-cnt" id="eatCnt">12곳 · 가격은 1인</p>
 
     <div class="eat-grid" id="eatGrid">
 
@@ -950,7 +951,7 @@
           <div class="eat-line"><span class="k">영업</span><span class="v"><b>일요일만 16:00~22:00</b> (구글 표기 23:00)</span></div>
           <div class="eat-line"><span class="k">이동</span><span class="v">차 <b>약 60분</b>(41.4km) · 저녁 교통에 따라 더 걸림</span></div>
           <div class="eat-line"><span class="k">먹거리</span><span class="v">스트리트 푸드 ฿40~120 · 망고 스티키 라이스 · 꼬치</span></div>
-          <p class="eat-tip">1/24(일) 저녁 저녁식사 대체 가능 · 주차 어려워 차량기사 대기 권장</p>
+          <p class="eat-tip">1/24(일) 저녁식사 대체 가능 · 주차 어려워 차량기사 대기 권장</p>
         </div>
       </article>
 
