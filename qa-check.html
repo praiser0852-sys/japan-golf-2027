@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>QA</title>
+<style>iframe{border:1px solid #999;display:block;margin:2px}pre{white-space:pre-wrap;font-size:13px;font-family:monospace}</style>
+</head><body>
+<pre id="out">measuring…</pre>
+<iframe class="fx" id="f320" src="phuket.html" width="320" height="600" aria-hidden="true" tabindex="-1"></iframe>
+<iframe class="fx" id="f390" src="phuket.html" width="390" height="600" aria-hidden="true" tabindex="-1"></iframe>
+<script>
+const out=[];
+function wait(f){return new Promise(res=>{
+  const ok=()=>f.contentDocument&&f.contentDocument.readyState==='complete'&&f.contentDocument.querySelector('#eatGrid .eat-card');
+  if(ok()) return res();
+  f.addEventListener('load',()=>setTimeout(res,400),{once:true});
+});}
+async function run(){
+  for (const [id,w] of [['f320',320],['f390',390]]){
+    const f=document.getElementById(id);
+    await wait(f);
+    const d=f.contentDocument, win=f.contentWindow, de=d.documentElement;
+    const over=[...d.querySelectorAll('body *')].filter(el=>{
+      const r=el.getBoundingClientRect();
+      return r.width>0 && (r.right>de.clientWidth+1 || r.left<-1);
+    }).map(el=>el.tagName+'.'+String(el.className).slice(0,22)+' r='+Math.round(el.getBoundingClientRect().right));
+    const card=d.querySelector('#eatGrid .eat-card.ph');
+    let lb={};
+    if(card){ card.click(); await new Promise(r=>setTimeout(r,1200));
+      const box=d.getElementById('lbBox').getBoundingClientRect(), img=d.getElementById('lbImg');
+      lb={open:d.getElementById('lb').classList.contains('open'), nw:img.naturalWidth,
+          boxL:Math.round(box.left), boxR:Math.round(box.right), boxW:Math.round(box.width), iw:win.innerWidth,
+          fits:(box.left>=0&&box.right<=win.innerWidth+1)};
+      d.getElementById('lbClose').click();
+    }
+    // filter test
+    const btns=d.querySelectorAll('#eatZones button');
+    btns.forEach(b=>{if(b.getAttribute('data-zone')==='air') b.click();});
+    const shown=[...d.querySelectorAll('#eatGrid .eat-card')].filter(c=>!c.hidden).length;
+    out.push({w, clientW:de.clientWidth, scrollW:de.scrollWidth, overflow:over, lb, filteredShown:shown, cnt:d.getElementById('eatCnt').textContent});
+  }
+  document.getElementById('out').textContent=JSON.stringify(out);
+}
+window.addEventListener('load',()=>setTimeout(run,600));
+</script>
+</body></html>
