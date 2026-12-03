@@ -1,42 +1,45 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><title>QA harness</title>
-<style>body{font-family:monospace;margin:0;padding:8px}iframe{border:1px solid #999;display:block;margin-bottom:6px}pre{white-space:pre-wrap;font-size:12px}</style>
+<style>iframe{border:1px solid #999;display:block;margin-bottom:4px}pre{white-space:pre-wrap;font-size:13px;font-family:monospace}</style>
 </head><body>
 <pre id="out">measuring…</pre>
-<iframe id="f320" src="phuket.html" width="320" height="700"></iframe>
-<iframe id="f360" src="phuket.html" width="360" height="700"></iframe>
-<iframe id="f390" src="phuket.html" width="390" height="700"></iframe>
+<iframe class="fx" id="f320" src="phuket.html" width="320" height="600"></iframe>
+<iframe class="fx" id="f360" src="phuket.html" width="360" height="600"></iframe>
+<iframe class="fx" id="f390" src="phuket.html" width="390" height="600"></iframe>
 <script>
 const out=[];
-function measure(id,w){
-  const f=document.getElementById(id);
-  try{
-    const d=f.contentDocument, win=f.contentWindow;
-    const de=d.documentElement;
+function afterLoad(f){
+  return new Promise(res=>{
+    if (f.contentDocument && f.contentDocument.readyState === 'complete' && f.contentDocument.querySelector('#eatGrid .eat-card')) return res();
+    f.addEventListener('load', ()=>setTimeout(res, 300), {once:true});
+  });
+}
+async function run(){
+  const frames=[['f320',320],['f360',360],['f390',390]];
+  for (const [id,w] of frames){
+    const f=document.getElementById(id);
+    await afterLoad(f);
+    const d=f.contentDocument, win=f.contentWindow, de=d.documentElement;
     const over=[...d.querySelectorAll('body *')].filter(el=>{
       const r=el.getBoundingClientRect();
-      return r.width>0 && (r.right > de.clientWidth+1 || r.left < -1);
-    }).slice(0,10).map(el=>el.tagName+'.'+(el.className&&el.className.toString().slice(0,30))+' right='+Math.round(el.getBoundingClientRect().right)+' w='+Math.round(el.getBoundingClientRect().width));
-    // open lightbox in iframe and measure
+      return r.width>0 && (r.right>de.clientWidth+1 || r.left<-1);
+    }).slice(0,8).map(el=>el.tagName+'.'+String(el.className).slice(0,24)+' r='+Math.round(el.getBoundingClientRect().right));
     const card=d.querySelector('#eatGrid .eat-card.ph');
-    card.click();
-    return new Promise(res=>setTimeout(()=>{
-      const lb=d.getElementById('lb'), img=d.getElementById('lbImg'), box=d.getElementById('lbBox');
-      const r=box.getBoundingClientRect();
-      const lbOpen=lb.classList.contains('open');
-      const fits = r.left>=0 && r.right<=win.innerWidth+1 && r.width<=win.innerWidth;
-      res({w:id, clientW:de.clientWidth, scrollW:de.scrollWidth, bodyScrollW:d.body.scrollWidth,
-           overflowCount:over.length, over:over,
-           lbOpen, imgNW:img.naturalWidth, boxW:Math.round(r.width), boxLeft:Math.round(r.left), boxRight:Math.round(r.right), iframeW:win.innerWidth, fits});
-    },1200));
-  }catch(e){return Promise.resolve({w:id, error:String(e)});}
-}
-(async()=>{
-  const res=[];
-  for (const [id,w] of [['f320',320],['f360',360],['f390',390]]){
-    res.push(await measure(id,w));
+    let lb={};
+    if(card){
+      card.click();
+      await new Promise(r=>setTimeout(r,1200));
+      const box=d.getElementById('lbBox').getBoundingClientRect();
+      const img=d.getElementById('lbImg');
+      lb={open:d.getElementById('lb').classList.contains('open'), nw:img.naturalWidth,
+          boxL:Math.round(box.left), boxR:Math.round(box.right), boxW:Math.round(box.width),
+          iw:win.innerWidth, ih:win.innerHeight, fits:(box.left>=0 && box.right<=win.innerWidth+1)};
+      d.getElementById('lbClose').click();
+    }
+    out.push({w, clientW:de.clientWidth, scrollW:de.scrollWidth, bodyScrollW:d.body.scrollWidth, overflow:over.length, over, lb});
   }
-  document.getElementById('out').textContent=JSON.stringify(res,null,1);
-})();
+  document.getElementById('out').textContent=JSON.stringify(out);
+}
+window.addEventListener('load', ()=>setTimeout(run, 800));
 </script>
 </body></html>
