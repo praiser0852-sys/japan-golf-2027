@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0C3527">
+<meta name="color-scheme" content="light">
+<title>오키나와 vs 미야자키 · 2027년 1월 8인 골프여행 비교</title>
+<style>
+  :root{
+    --bg:#F7F5EF; --card:#FFFFFF;
+    --ink:#16211B; --ink2:#44514A; --muted:#79847D;
+    --line:#E6E2D6; --line2:#F1EEE6;
+    --green:#14532D; --green-deep:#0C3527; --green-soft:#EDF4EF;
+    --gold:#B08A4F; --gold-deep:#8A6832; --gold-soft:#F8F1E2;
+    --oki:#0E7490; --oki-soft:#E8F4F7;
+    --miy:#B45309; --miy-soft:#FCF1E4;
+    --radius:18px;
+    --shadow:0 1px 2px rgba(20,32,25,.04), 0 12px 30px rgba(20,32,25,.06);
+    --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    font-family:var(--sans); background:radial-gradient(1100px 520px at 50% -220px,#FCFBF6 0%,var(--bg) 62%);
+    color:var(--ink); font-size:15px; line-height:1.6; word-break:keep-all; overflow-wrap:anywhere;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  svg{display:block}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
+  .ic{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+  /* ── hero ─────────────────────────────── */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(158deg,#0A2C21 0%,#103E2C 48%,#1A5A3C 100%);color:#fff;padding:28px 0 26px;border-radius:0 0 28px 28px}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 220px at 88% 0%,rgba(231,201,139,.18),transparent 70%);pointer-events:none}
+  .hero-in{position:relative;z-index:2}
+  .hero-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .eyebrow{font-size:10px;font-weight:800;letter-spacing:.2em;color:#E2CFA5}
+  .stamp{font-size:10px;color:#A9BFB1;letter-spacing:.04em;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px 8px;white-space:nowrap}
+  h1{font-size:clamp(29px,9vw,46px);line-height:1.08;letter-spacing:-.035em;font-weight:800;margin:16px 0 9px;position:relative;z-index:2}
+  h1 .vs{font-size:.6em;font-weight:600;color:#E7C98B;margin:0 .12em;letter-spacing:0;vertical-align:.05em}
+  .lede{font-size:13px;line-height:1.65;color:#C9D6CE;letter-spacing:.01em;position:relative;z-index:2}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;position:relative;z-index:2}
+  .hero-chips span{font-size:10.5px;font-weight:700;color:#D8E4DB;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:4px 9px;letter-spacing:.02em}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:18px;padding-top:15px;border-top:1px solid rgba(255,255,255,.14);position:relative;z-index:2}
+  .hero-stats b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.01em;color:#fff;font-variant-numeric:tabular-nums}
+  .hero-stats span{display:block;font-size:10px;color:#A9BFB1;margin-top:1px;letter-spacing:.02em}
+  .hero-art{position:absolute;right:-46px;top:8px;width:190px;height:190px;color:#E7C98B;opacity:.32;z-index:1;pointer-events:none}
+
+  /* ── sticky controls ──────────────────── */
+  .toolbar{position:sticky;top:0;z-index:60;background:rgba(247,245,239,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,226,214,.7);padding:9px 0 7px;transition:box-shadow .2s}
+  .toolbar.stuck{box-shadow:0 8px 24px rgba(20,32,25,.07)}
+  .date-switch{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#EBE7DD;border-radius:14px;padding:4px}
+  .ds{border-radius:11px;padding:6px 8px 7px;display:flex;flex-direction:column;align-items:center;gap:0;color:var(--ink2);transition:background .18s,color .18s,box-shadow .18s}
+  .ds .ds-dow{font-size:9.5px;font-weight:800;letter-spacing:.12em;color:var(--muted)}
+  .ds .ds-date{font-size:13.5px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+  .ds[aria-pressed="true"]{background:#fff;color:var(--green);box-shadow:0 1px 2px rgba(20,32,25,.07),0 5px 14px rgba(20,32,25,.07)}
+  .ds[aria-pressed="true"] .ds-dow{color:var(--gold-deep)}
+  .jump{display:flex;gap:5px;overflow-x:auto;margin-top:7px;padding-bottom:1px;scrollbar-width:none}
+  .jump::-webkit-scrollbar{display:none}
+  .jump a{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--muted);padding:4px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);letter-spacing:.01em}
+  .jump a:hover{color:var(--green);border-color:#C9DACD}
+
+  /* ── sections ─────────────────────────── */
+  main{padding-bottom:8px}
+  .sec{margin-top:27px;scroll-margin-top:116px}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:11px}
+  .kicker{font-size:9.5px;font-weight:800;letter-spacing:.18em;color:var(--gold-deep)}
+  h2{font-size:21px;line-height:1.25;letter-spacing:-.025em;font-weight:800;margin-top:2px}
+  .sec-note{font-size:10.5px;color:var(--muted);text-align:right;line-height:1.4;padding-bottom:2px;flex:0 0 auto}
+
+  .take{display:flex;gap:9px;align-items:flex-start;background:linear-gradient(180deg,#FFFDF8,#FFF9EE);border:1px solid #EEE0C6;border-radius:14px;padding:11px 13px;margin-bottom:10px;font-size:12px;line-height:1.65;color:#5C4A2C}
+  .take b{color:#3E3220}
+  .take .ic{flex:0 0 auto;margin-top:2px;color:var(--gold-deep)}
+
+  /* comparison */
+  .cmp{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .cmp-top{display:grid;grid-template-columns:1fr 1fr;background:#FBFAF5;border-bottom:1px solid var(--line)}
+  .cmp-region{display:flex;align-items:center;gap:8px;padding:11px 11px;min-width:0}
+  .cmp-region.oki{border-left:3px solid var(--oki);background:linear-gradient(180deg,#F2FAFC,#FBFAF5)}
+  .cmp-region.miy{border-left:3px solid var(--miy);background:linear-gradient(180deg,#FDF6EE,#FBFAF5)}
+  .r-ico{font-size:17px;line-height:1;flex:0 0 auto}
+  .cmp-region b{display:block;font-size:13.5px;line-height:1.2}
+  .cmp-region small{display:block;font-size:9.5px;color:var(--muted);margin-top:2px;line-height:1.3}
+  .cmp-row{border-top:1px solid var(--line2)}
+  .cmp-label{font-size:9.5px;font-weight:800;color:var(--muted);letter-spacing:.06em;padding:7px 11px 3px;background:#FCFBF7}
+  .cmp-label span{font-weight:600;letter-spacing:0;color:#98A19B}
+  .cmp-cols{display:grid;grid-template-columns:1fr 1fr}
+  .cmp-cell{padding:6px 11px 10px;min-width:0}
+  .cmp-cell.oki{background:#FBFDFD;border-left:3px solid var(--oki)}
+  .cmp-cell.miy{background:#FFFDFA;border-left:3px solid var(--miy)}
+  .v-main{font-size:12.5px;color:var(--ink2);line-height:1.45;font-weight:600}
+  .v-main b{font-size:16.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .v-sub{font-size:10.5px;color:var(--muted);line-height:1.5;margin-top:2px}
+  .v-sub b{color:var(--ink2);font-weight:800}
+  .v-sub + .v-sub{margin-top:3px}
+  .badge{display:inline-flex;align-items:center;gap:3px;font-size:9.5px;font-weight:800;padding:2px 6px;border-radius:999px;line-height:1.5;margin:1px 3px 1px 0;vertical-align:top}
+  .badge.ok{background:#E8F5EC;color:#15803D}
+  .badge.warn{background:#FDF0E1;color:#A84A08}
+  .badge.info{background:#E6F4F7;color:#0E7490}
+  .badge .ic{width:10px;height:10px;stroke-width:2.2}
+
+  .temp{margin:6px 0 1px}
+  .temp-track{position:relative;height:7px;border-radius:99px;background:linear-gradient(90deg,#DCEBF1 0%,#EEF1E6 55%,#F7E2C8 100%);overflow:hidden}
+  .temp-track i{position:absolute;top:0;bottom:0;border-radius:99px}
+  .temp-track i.oki{background:var(--oki)}
+  .temp-track i.miy{background:var(--miy)}
+  .temp-scale{display:flex;justify-content:space-between;font-size:8.5px;color:#A7AFA9;margin-top:2px;font-variant-numeric:tabular-nums}
+  .meter{height:6px;border-radius:99px;background:#EFECE4;overflow:hidden;margin:6px 0 1px}
+  .meter i{display:block;height:100%;border-radius:99px}
+
+  .callout{display:flex;gap:9px;padding:11px 12px;border-radius:14px;margin-top:9px;font-size:11.5px;line-height:1.62}
+  .callout .ic{flex:0 0 auto;width:15px;height:15px;margin-top:1px}
+  .callout b{font-weight:800}
+  .callout p{margin:2px 0 0}
+  .callout.warn{background:#FDF4E8;border:1px solid #F0DCBE;color:#74470F}
+  .callout.warn b{color:#8A4A08}
+  .callout.info{background:#EEF7F9;border:1px solid #D4E9EE;color:#155E6E}
+  .callout.info b{color:#0D5A6A}
+
+  .verdicts{display:grid;gap:9px;margin-top:11px}
+  @media(min-width:600px){.verdicts{grid-template-columns:1fr 1fr}}
+  .vd{border-radius:16px;padding:13px;border:1px solid var(--line);background:#fff}
+  .vd.oki{background:linear-gradient(180deg,#F2FAFC,#fff);border-color:#D6E9EF}
+  .vd.miy{background:linear-gradient(180deg,#FDF6EE,#fff);border-color:#EFDDC6}
+  .vd-h{font-size:11.5px;color:var(--muted);font-weight:700}
+  .vd-h b{font-size:14.5px;color:var(--ink);margin-left:4px;letter-spacing:-.01em}
+  .vd ul{list-style:none;padding:0;margin:7px 0 0}
+  .vd li{position:relative;padding-left:14px;font-size:11.5px;color:var(--ink2);margin:3px 0;line-height:1.5}
+  .vd li::before{content:"";position:absolute;left:1px;top:6px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+
+  /* cost */
+  .ctrl{background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 11px;margin-bottom:9px}
+  .ctrl-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .ctrl-label{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.08em}
+  .seg{display:inline-flex;background:#EFECE4;border-radius:10px;padding:3px;gap:2px}
+  .seg button{padding:4px 12px;border-radius:8px;font-size:11.5px;font-weight:800;color:var(--ink2);transition:.15s}
+  .seg button[aria-pressed="true"]{background:#fff;color:var(--green);box-shadow:0 1px 3px rgba(20,32,25,.1)}
+  .seg button:disabled{opacity:.32;text-decoration:line-through}
+  .ctrl-hint{flex:1 1 100%;font-size:10.5px;color:var(--muted);margin:0;line-height:1.5}
+  @media(min-width:560px){.ctrl-hint{flex:1 1 auto;text-align:right;margin:0}}
+
+  .opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:11px}
+  @media(min-width:640px){.opt-grid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:339px){.opt{padding:8px 9px 9px}.opt-name{font-size:12px}.opt-sub{font-size:9px}}
+  .opt{position:relative;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 10px 10px;display:flex;flex-direction:column;gap:1px;min-height:92px;transition:border-color .15s,background .15s,box-shadow .15s;overflow:hidden}
+  .opt[aria-pressed="true"]{border-color:var(--green);background:#F6FBF7;box-shadow:0 0 0 2px rgba(20,83,45,.13),0 6px 18px rgba(20,83,45,.07)}
+  .opt-reg{font-size:8.5px;font-weight:800;letter-spacing:.1em;color:var(--oki);padding-right:18px}
+  .opt-reg.miyazaki{color:var(--miy)}
+  .opt-name{font-size:12.5px;font-weight:800;line-height:1.28;letter-spacing:-.015em;color:var(--ink)}
+  .opt-sub{font-size:9.5px;color:var(--muted);line-height:1.4;margin-top:1px}
+  .opt-price{margin-top:auto;padding-top:5px;font-size:11px;font-weight:800;color:var(--gold-deep);font-variant-numeric:tabular-nums}
+  .opt[aria-pressed="true"]::after{content:"✓";position:absolute;top:7px;right:8px;width:15px;height:15px;border-radius:50%;background:var(--green);color:#fff;font-size:9px;font-weight:900;display:flex;align-items:center;justify-content:center;line-height:1}
+
+  .total{position:relative;overflow:hidden;border-radius:20px;padding:15px 16px 16px;background:linear-gradient(145deg,#0A3024 0%,#12452F 55%,#1B5B3E 100%);color:#fff;box-shadow:0 14px 34px rgba(12,53,39,.24)}
+  .total::after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;right:-95px;top:-115px;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 0 28px rgba(255,255,255,.05),0 0 0 62px rgba(255,255,255,.03);pointer-events:none}
+  .total-top{display:flex;align-items:center;justify-content:space-between;gap:9px;position:relative;z-index:1}
+  .total .lbl{font-size:11px;color:#B9CDBF;letter-spacing:.01em;line-height:1.35}
+  .hole-badge{font-size:10px;font-weight:800;color:#F1DFB9;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:3px 9px;white-space:nowrap;flex:0 0 auto}
+  .num-row{display:flex;align-items:baseline;gap:4px;margin-top:4px;position:relative;z-index:1}
+  .num-row .pre{font-size:12px;color:#CFE0D4}
+  .num{font-family:Georgia,"Times New Roman",serif;font-size:45px;line-height:1.02;letter-spacing:-.02em;font-variant-numeric:tabular-nums;font-weight:600}
+  .unit{font-size:13.5px;color:#CFE0D4;font-weight:800}
+  .rng{font-size:11px;color:#B9CDBF;margin-top:5px;position:relative;z-index:1;line-height:1.55}
+  .delta{display:inline-block;margin-top:8px;font-size:10.5px;font-weight:800;color:#F3E3C3;background:rgba(231,201,139,.13);border:1px solid rgba(231,201,139,.25);border-radius:8px;padding:3px 8px;position:relative;z-index:1;line-height:1.5}
+
+  .parts-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 13px;margin-top:9px}
+  .parts-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px}
+  .parts-head b{font-size:12.5px}
+  .parts-head span{font-size:10px;color:var(--muted)}
+  .stack{display:flex;height:9px;border-radius:99px;overflow:hidden;background:#F0EEE6;margin-bottom:10px}
+  .stack i{display:block;height:100%;transition:width .35s ease}
+  .stack i + i{border-left:2px solid #fff}
+  .part{display:grid;grid-template-columns:42px 1fr 54px;align-items:center;gap:8px;padding:3.5px 0}
+  .pname{font-size:10.5px;font-weight:700;color:var(--ink2)}
+  .bar{height:8px;background:#F1EFE8;border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;border-radius:99px;transition:width .35s ease}
+  .amt{text-align:right;font-size:11px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .basis{font-size:10px;color:var(--muted);line-height:1.6;margin:8px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
+
+  .why{margin-top:9px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 13px}
+  .why summary{cursor:pointer;list-style:none;padding:10px 0;font-size:11.5px;font-weight:800;color:var(--ink2);display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .why summary::-webkit-details-marker{display:none}
+  .why summary::after{content:"+";font-weight:700;color:var(--gold-deep);font-size:15px}
+  .why[open] summary::after{content:"–"}
+  .why-body{padding-bottom:11px}
+  .why-lead{font-size:11.5px;color:var(--ink2);line-height:1.65;margin:0 0 7px}
+  .why-lead b{color:var(--ink)}
+  .why-rows{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+  .why-chip{font-size:10.5px;font-weight:700;color:var(--ink2);background:#F7F5EF;border:1px solid var(--line);border-radius:8px;padding:3px 7px}
+  .why-chip.up{color:#A84A08;background:#FDF4E8;border-color:#F0DCBE}
+  .why-chip.down{color:#15803D;background:#EEF8F1;border-color:#D5EADB}
+  .why-foot{font-size:10.5px;color:var(--muted);line-height:1.65;margin:0}
+
+  /* schedule */
+  .tabs{display:flex;gap:5px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:7px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:11.5px;font-weight:800;color:var(--ink2);white-space:nowrap;transition:.15s}
+  .tab[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+  .tl-note{font-size:10.5px;color:var(--muted);line-height:1.6;margin:6px 2px 7px}
+  .day-chips{display:flex;gap:4px;margin:1px 0 4px;overflow-x:auto;scrollbar-width:none}
+  .day-chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;font-size:10.5px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted)}
+  .chip[aria-pressed="true"]{background:#0F3D2C;color:#fff;border-color:#0F3D2C}
+  .tl-day{margin-top:11px}
+  .tl-day-head{display:flex;align-items:center;gap:7px;margin-bottom:5px}
+  .tl-day-head .d{background:#0F3D2C;color:#fff;font-size:9.5px;font-weight:900;padding:3px 7px;border-radius:6px;letter-spacing:.08em}
+  .tl-day-head .date{font-size:11.5px;color:var(--muted);font-weight:700}
+  .tl-day-head .sum{margin-left:auto;font-size:9.5px;color:var(--gold-deep);font-weight:800}
+  .tl-list{position:relative}
+  .tl-item{display:grid;grid-template-columns:43px 20px 1fr;gap:6px;position:relative;padding:3px 0}
+  .tl-time{font-size:10px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:9px;text-align:right;line-height:1.2}
+  .tl-rail{position:relative;display:flex;justify-content:center}
+  .tl-rail::before{content:"";position:absolute;top:0;bottom:-6px;width:1px;background:var(--line)}
+  .tl-item:last-child .tl-rail::before{display:none}
+  .dot{width:20px;height:20px;border-radius:50%;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-top:4px;position:relative;z-index:1;color:var(--green)}
+  .dot .ic{width:11px;height:11px;stroke-width:2}
+  .tl-body{background:#fff;border:1px solid var(--line);border-radius:11px;padding:8px 10px;margin-bottom:2px;min-width:0}
+  .tl-body b{display:block;font-size:12px;line-height:1.4;letter-spacing:-.01em}
+  .tl-body p{margin:1px 0 0;font-size:10.5px;color:var(--muted);line-height:1.55}
+  .tl-body .tag{display:inline-block;margin-top:4px;font-size:9px;font-weight:800;color:var(--gold-deep);background:#FBF4E6;border:1px solid #F0E3C9;border-radius:5px;padding:1px 6px;line-height:1.6}
+  .tl-item.is-golf .dot{background:var(--green);border-color:var(--green);color:#fff}
+  .tl-item.is-golf .tl-body{border-color:#CFE3D5;background:#FBFDFB}
+  .tl-item.is-flight .dot{background:#F3FAFC;border-color:#CFE6EC;color:var(--oki)}
+  .tl-item.is-food .dot{background:#FDF7EF;border-color:#F0DFC9;color:var(--miy)}
+  .tl-item.is-onsen .dot{background:#FDF7EF;border-color:#F0DFC9;color:var(--miy)}
+  .tl-item.is-move .dot{color:#64748B;border-color:#E2E8F0;background:#F8FAFC}
+
+  /* share */
+  .share-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:13px;box-shadow:var(--shadow)}
+  .share-lead{font-size:11px;color:var(--muted);margin:0 0 8px;line-height:1.55}
+  .share-btns{display:grid;gap:7px}
+  @media(min-width:560px){.share-btns{grid-template-columns:1fr 1fr}}
+  .share-label{display:flex;align-items:center;gap:6px;margin:13px 0 6px;font-size:9.5px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+  .share-label::after{content:"";flex:1;height:1px;background:var(--line2)}
+  .share-pre{background:#FAF9F4;border:1px dashed #DCD7C8;border-radius:12px;padding:11px;font-size:11.5px;line-height:1.7;white-space:pre-wrap;color:var(--ink2)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:46px;border-radius:12px;font-size:13px;font-weight:800;border:1px solid transparent;transition:transform .12s,background .15s}
+  .btn .ic{width:15px;height:15px}
+  .btn.primary{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(20,83,45,.2)}
+  .btn.primary:active{transform:translateY(1px)}
+  .btn.ghost{background:#fff;border-color:var(--line);color:var(--ink2)}
+  .share-tip{font-size:10px;color:var(--muted);margin:8px 0 0;line-height:1.6}
+  .share-tip b{color:var(--ink2)}
+
+  .foot{padding:20px 2px 34px;border-top:1px solid var(--line);margin-top:27px;font-size:10px;color:var(--muted);line-height:1.7}
+  .foot b{color:var(--ink2)}
+  .foot details{margin:7px 0}
+  .foot summary{cursor:pointer;font-weight:800;color:var(--ink2)}
+  .foot ul{margin:5px 0 0;padding-left:15px}
+  .foot li{margin:3px 0}
+  .toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,80px);background:#0F3D2C;color:#fff;font-size:11.5px;font-weight:700;padding:10px 15px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.22);opacity:0;transition:opacity .22s,transform .22s;z-index:100;pointer-events:none;max-width:calc(100% - 28px);text-align:center;line-height:1.5}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M6 21V4"/><path d="M6 4h11l-2 4 2 4H6"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M4 16h16M6 16v-4l2-5h8l2 5v4"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/><path d="M10 7V4h6v3"/></symbol>
+    <symbol id="i-onsen" viewBox="0 0 24 24"><path d="M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0"/><path d="M4 19c2-1.5 4-1.5 6 0s4 1.5 6 0"/><path d="M8 10c0-2 2-2 2-4M13 10c0-2 2-2 2-4M18 10c0-2 2-2 2-4"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v7a2 2 0 0 0 4 0V3"/><path d="M9 10v11"/><path d="M17 3c-1.6 1.5-2 3.2-2 5.5 0 1.6.8 2.5 2 2.5V21"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="m4 11 8-7 8 7"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="i-temp" viewBox="0 0 24 24"><path d="M12 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0Z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5H5a2 2 0 0 0-2 2v10"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v5M12 17h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 17h16M5 17v-4l2-5h10l2 5v4"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4" r="1.5"/><path d="m10 21 2-6-2-3 3-3 3 4 3 1"/><path d="m8 12 2-3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-top">
+      <span class="eyebrow">2027 WINTER GOLF TRIP</span>
+      <span class="stamp">2026.12.03 기준</span>
+    </div>
+    <h1>오키나와 <span class="vs">vs</span> 미야자키</h1>
+    <p class="lede">1월 말, 8명이 떠나는 2박 3일.<br>따뜻함과 노캐디, 아니면 온천과 미식.</p>
+    <div class="hero-chips">
+      <span>8명 · 4인 2조</span><span>2박 3일</span><span>직항</span><span>노캐디</span>
+    </div>
+    <div class="hero-stats">
+      <div><b>117~195만</b><span>1인 예상 총액</span></div>
+      <div><b>36~54홀</b><span>최대 라운딩</span></div>
+      <div><b>6개</b><span>비교 상품</span></div>
+    </div>
+  </div>
+  <svg class="hero-art" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="150" cy="58" r="54" fill="none" stroke="currentColor" stroke-width="1"/>
+    <ellipse cx="100" cy="172" rx="78" ry="13" fill="rgba(255,255,255,.06)"/>
+    <path d="M64 168V66" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M64 66h50l-9 17 9 17H64" fill="rgba(231,201,139,.18)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="46" cy="170" r="3.5" fill="#E7C98B"/>
+    <path d="M120 150c14-10 30-8 42 2" fill="none" stroke="currentColor" stroke-width="1" opacity=".7"/>
+  </svg>
+</header>
+
+<div class="toolbar" id="toolbar">
+  <div class="wrap">
+    <div class="date-switch" role="group" aria-label="출발일 선택">
+      <button class="ds" type="button" data-date="A" aria-pressed="true">
+        <span class="ds-dow">목 ~ 토</span><span class="ds-date">1/28 – 1/30</span>
+      </button>
+      <button class="ds" type="button" data-date="B" aria-pressed="false">
+        <span class="ds-dow">금 ~ 일</span><span class="ds-date">1/29 – 1/31</span>
+      </button>
+    </div>
+    <nav class="jump" aria-label="구역 이동">
+      <a href="#compare">한눈에</a><a href="#cost">비용</a><a href="#schedule">일정</a><a href="#share">공유</a>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- 01 ─────────────────────────────── -->
+  <section class="sec" id="compare">
+    <div class="sec-head">
+      <div><div class="kicker">01 · AT A GLANCE</div><h2>한눈에 비교</h2></div>
+      <div class="sec-note">1월 말 평년<br>8인 기준</div>
+    </div>
+
+    <div class="take">
+      <svg class="ic"><use href="#i-spark"></use></svg>
+      <div><b>따뜻함·100% 노캐디·54홀</b>은 오키나와, <b>맑은 하늘·온천·미식·5성 리조트</b>는 미야자키입니다.</div>
+    </div>
+
+    <div class="cmp">
+      <div class="cmp-top">
+        <div class="cmp-region oki">
+          <span class="r-ico">🏝️</span>
+          <div><b>오키나와</b><small>따뜻함 · 100% 노캐디</small></div>
+        </div>
+        <div class="cmp-region miy">
+          <span class="r-ico">♨️</span>
+          <div><b>미야자키</b><small>맑음 · 온천 · 미식</small></div>
+        </div>
+      </div>
+
+      <div class="cmp-row">
+        <div class="cmp-label">기온 <span>(1월 말 평년)</span></div>
+        <div class="cmp-cols">
+          <div class="cmp-cell oki">
+            <div class="v-main"><b>19.8°</b> / 14.9°</div>
+            <div class="temp"><div class="temp-track"><i class="oki" style="left:74.5%;width:24.5%"></i></div><div class="temp-scale"><span>0°</span><span>10°</span><span>20°</span></div></div>
+            <div class="v-sub">반팔 · 바람막이 라운드</div>
+          </div>
+          <div class="cmp-cell miy">
+            <div class="v-main"><b>12.6~13.0°</b></div>
+            <div class="temp"><div class="temp-track"><i class="miy" style="left:14%;width:51%"></i></div><div class="temp-scale"><span>0°</span><span>10°</span><span>20°</span></div></div>
+            <div class="v-sub">최저 2.8~3.0° · 아침 패딩 필수</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-row">
+        <div class="cmp-label">날씨 · 일조 <span>(1월 말 평년)</span></div>
+        <div class="cmp-cols">
+          <div class="cmp-cell oki">
+            <div class="v-main"><b>93h</b> 일조</div>
+            <div class="meter"><i style="width:46.5%;background:var(--oki)"></i></div>
+            <div class="v-sub">강수 약 9일 · 흐림·비 잦음</div>
+          </div>
+          <div class="cmp-cell miy">
+            <div class="v-main"><b>193h</b> 일조</div>
+            <div class="meter"><i style="width:96.5%;background:var(--miy)"></i></div>
+            <div class="v-sub">강수 약 5.7일 · <b>오키나와의 2배</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-row">
+        <div class="cmp-label">직항 · 귀국 시각</div>
+        <div class="cmp-cols">
+          <div class="cmp-cell oki">
+            <div class="v-main"><b>인천</b> 08:15 → 10:40</div>
+            <div class="v-sub">귀국 16:50 · 18:35 → <b>54홀 가능</b></div>
+            <div class="v-sub">청주 <span id="cmpCjjOut">06:55 → 09:00</span> · 귀국 10:10 → 36홀</div>
+          </div>
+          <div class="cmp-cell miy">
+            <div class="v-main"><b>인천</b> 09:20 → 11:00</div>
+            <div class="v-sub">귀국 12:10 → 13:55 · <b>36홀</b></div>
+            <div class="v-sub">청주 직항 없음 · 비행 1시간 40분</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-row">
+        <div class="cmp-label">플레이 방식</div>
+        <div class="cmp-cols">
+          <div class="cmp-cell oki">
+            <span class="badge ok"><svg class="ic"><use href="#i-check"></use></svg>100% 노캐디</span>
+            <div class="v-sub">승용카트 · 18홀 스루플레이</div>
+            <div class="v-sub">점심 휴식 없이 연속 진행</div>
+          </div>
+          <div class="cmp-cell miy">
+            <span class="badge ok"><svg class="ic"><use href="#i-check"></use></svg>톰왓슨 노캐디</span>
+            <span class="badge warn"><svg class="ic"><use href="#i-warn"></use></svg>피닉스CC 캐디·도보</span>
+            <div class="v-sub">피닉스CC는 기본 상품이 캐디 필수</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-row">
+        <div class="cmp-label">숙소 · 온천</div>
+        <div class="cmp-cols">
+          <div class="cmp-cell oki">
+            <div class="v-main">카누차 · PGM · 나하</div>
+            <div class="v-sub">북부 리조트 / 온나손 / 시내 호텔</div>
+            <div class="v-sub">리조트 풀·온천, 국제거리 도보</div>
+          </div>
+          <div class="cmp-cell miy">
+            <div class="v-main">시가이아 오션 타워</div>
+            <div class="v-sub">5성급 · 구 쉐라톤</div>
+            <div class="v-sub">천연온천 소센큐 무제한</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-row">
+        <div class="cmp-label">음식</div>
+        <div class="cmp-cols">
+          <div class="cmp-cell oki">
+            <div class="v-main">국제거리 이자카야</div>
+            <div class="v-sub">아구 돼지 · 스테이크 · 오키나와 소바</div>
+          </div>
+          <div class="cmp-cell miy">
+            <div class="v-main">미야자키규 · 지토리</div>
+            <div class="v-sub">토종닭 숯불구이 · 호텔 뷔페</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-row">
+        <div class="cmp-label">2박 3일 최대 홀수</div>
+        <div class="cmp-cols">
+          <div class="cmp-cell oki">
+            <div class="v-main"><b>최대 54홀</b> <span style="font-size:11px">(인천)</span> / <b>36홀</b> <span style="font-size:11px">(청주)</span></div>
+            <div class="v-sub">기본 2라운드 · 인천은 1라운드 추가 가능</div>
+          </div>
+          <div class="cmp-cell miy">
+            <div class="v-main"><b>36홀</b></div>
+            <div class="v-sub">기본 2라운드 · 보통 27~36홀</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout warn">
+      <svg class="ic"><use href="#i-warn"></use></svg>
+      <div><b>미야자키 피닉스 CC 주의</b><p>기본 상품은 <b>캐디 필수 + 도보 라운드</b>입니다. 100% 노캐디를 원하면 톰 왓슨 GC·미야자키 CC 조합으로 예약하세요. 일부 상품만 카트 변형이 있습니다.</p></div>
+    </div>
+    <div class="callout info">
+      <svg class="ic"><use href="#i-clock"></use></svg>
+      <div><b>오키나와 청주 출발은 36홀</b><p>귀국편이 오전 10:10이라 마지막 날 라운딩이 없습니다. 54홀을 원하면 인천 LCC 저녁 귀국(16:50·18:35)을 선택하세요.</p></div>
+    </div>
+
+    <div class="verdicts">
+      <div class="vd oki">
+        <div class="vd-h">이런 팀이면 <b>오키나와</b></div>
+        <ul>
+          <li>반팔로 편하게 치고 싶다</li>
+          <li>100% 노캐디 카트가 중요하다</li>
+          <li>청주에서 가깝게, 가성비 위주</li>
+          <li>54홀까지 욕심낸다</li>
+        </ul>
+      </div>
+      <div class="vd miy">
+        <div class="vd-h">이런 팀이면 <b>미야자키</b></div>
+        <ul>
+          <li>맑은 하늘·온천·5성 리조트</li>
+          <li>미야자키규·지토리 미식</li>
+          <li>명문 피닉스CC를 경험</li>
+          <li>아침 추위는 감수한다</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 ─────────────────────────────── -->
+  <section class="sec" id="cost">
+    <div class="sec-head">
+      <div><div class="kicker">02 · BUDGET</div><h2>비용 시뮬레이터</h2></div>
+      <div class="sec-note">1인 예상<br>100엔 = 950원</div>
+    </div>
+
+    <div class="ctrl">
+      <div class="ctrl-row">
+        <span class="ctrl-label">출발지</span>
+        <div class="seg" id="originSeg" role="group" aria-label="출발지 선택">
+          <button type="button" data-origin="icn" aria-pressed="true">인천</button>
+          <button type="button" data-origin="cjj" aria-pressed="false">청주</button>
+        </div>
+        <p class="ctrl-hint" id="originHint">LCC 조·석 · 귀국 16:50/18:35 → 최대 54홀</p>
+      </div>
+    </div>
+
+    <div class="opt-grid" id="optGrid"></div>
+
+    <div class="total">
+      <div class="total-top">
+        <span class="lbl" id="totalLbl">1인 예상 총액</span>
+        <span class="hole-badge" id="holeBadge">54홀 가능</span>
+      </div>
+      <div class="num-row"><span class="pre">약</span><span class="num" id="totalNum">145</span><span class="unit">만 원</span></div>
+      <div class="rng" id="totalRange">142~147만 원 · 8인 약 1,136~1,176만 원</div>
+      <div class="delta" id="totalDelta">금요일 출발은 17만 원 더 비싸요</div>
+    </div>
+
+    <div class="parts-card">
+      <div class="parts-head"><b>항목별 분해</b><span>1인 기준 · 만 원</span></div>
+      <div class="stack" id="stack" aria-hidden="true"></div>
+      <div class="part-list" id="partList"></div>
+      <p class="basis" id="basisNote"></p>
+    </div>
+
+    <details class="why">
+      <summary>금요일 vs 목요일, 무엇이 비싸지나</summary>
+      <div class="why-body" id="whyBody"></div>
+    </details>
+  </section>
+
+  <!-- 03 ─────────────────────────────── -->
+  <section class="sec" id="schedule">
+    <div class="sec-head">
+      <div><div class="kicker">03 · ITINERARY</div><h2>Day 1–3 일정</h2></div>
+      <div class="sec-note">티오프·이동은<br>예시 동선</div>
+    </div>
+
+    <div class="tabs" id="regionTabs" role="group" aria-label="지역·출발지 선택">
+      <button type="button" class="tab" data-tl="ok-icn" aria-pressed="true">오키나와 · 인천</button>
+      <button type="button" class="tab" data-tl="ok-cjj" aria-pressed="false">오키나와 · 청주</button>
+      <button type="button" class="tab" data-tl="miy-icn" aria-pressed="false">미야자키 · 인천</button>
+    </div>
+    <p class="tl-note" id="tlNote"></p>
+    <div class="day-chips" id="dayChips" role="group" aria-label="일차 선택">
+      <button type="button" class="chip" data-day="all" aria-pressed="true">전체</button>
+      <button type="button" class="chip" data-day="1" aria-pressed="false">Day 1</button>
+      <button type="button" class="chip" data-day="2" aria-pressed="false">Day 2</button>
+      <button type="button" class="chip" data-day="3" aria-pressed="false">Day 3</button>
+    </div>
+    <div id="timeline"></div>
+  </section>
+
+  <!-- 04 ─────────────────────────────── -->
+  <section class="sec" id="share">
+    <div class="sec-head">
+      <div><div class="kicker">04 · SHARE</div><h2>동반자에게 보내기</h2></div>
+      <div class="sec-note">카카오톡<br>붙여넣기용</div>
+    </div>
+
+    <div class="share-card">
+      <p class="share-lead">선택한 날짜·출발지·상품이 반영된 요약입니다. 복사해서 단체방에 붙여넣으세요.</p>
+      <div class="share-btns">
+        <button type="button" class="btn primary" id="copyBtn"><svg class="ic"><use href="#i-copy"></use></svg>요약 복사하기</button>
+        <button type="button" class="btn ghost" id="shareBtn"><svg class="ic"><use href="#i-share"></use></svg>공유하기</button>
+      </div>
+      <div class="share-label">보낼 내용 미리보기</div>
+      <div class="share-pre" id="sharePre"></div>
+      <p class="share-tip">카카오톡에서 파일이 바로 안 열리면 <b>‘다른 앱으로 열기’ → Chrome / Safari</b>를 선택하세요.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><b>계산 기준</b> · 2026-12-03 조회/추정 · 환율 100엔 = 950원 · 8명 4인 2조(2인/3인 추가요금 없음) · 2인 1실 4실</p>
+    <details>
+      <summary>출처와 전제 보기</summary>
+      <ul>
+        <li>항공: 네이버 항공권에서 2027-01-28~30 / 01-29~31, 성인 8명 직항으로 조회한 최저 운임대.</li>
+        <li>오키나와 8인 직항 운임: 인천 LCC 목 540,300~565,900원 / 금 542,900~564,500원, 청주 에어로케이 목 592,000원~ / 금 655,700원~.</li>
+        <li>오키나와 청주: 에어로케이. 인천: LCC 조출발·석귀국 조합(예: 트리니티 08:15, 제주항공 16:50 / 이스타 18:35).</li>
+        <li>미야자키: 아시아나 OZ158/OZ157, 2026-12-18~2027-03-27 매일 운항. 왕복 35~46만 원대(8인 조회).</li>
+        <li>인천~오키나와 대한항공 8인 운임은 756,800~781,500원(참고, LCC보다 20만 원 이상 높음).</li>
+        <li>날씨: 1월 말 평년값(최고/최저, 일조시간, 강수일).</li>
+        <li>그린피·숙박: 1월 톱시즌 공개 시세. 카누차 숙박객 평일 ¥31,500 / 주말 ¥38,500(1인), PGM 주말 상단 ¥33,120.</li>
+        <li>1인 총액은 항공·숙소·골프·기타(식사·이동·카트·입욕세·예비비)의 추정 합계이며, 8인 총액은 단순 ×8입니다.</li>
+        <li>패키지 상품은 여행사별 포함 항목과 티오프가 달라 총액만 비교하세요.</li>
+      </ul>
+    </details>
+    <p style="margin-top:7px">항공·숙소·그린피는 조회 시점과 여행사에 따라 달라집니다. 예약 확정 전 최종 견적을 확인하세요.</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var $ = function(sel, root){ return (root || document).querySelector(sel); };
+  var $$ = function(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  var D = {
+    A: { key:'A', label:'1/28(목)~30(토)', day1:'1/28 (목)', day2:'1/29 (금)', day3:'1/30 (토)' },
+    B: { key:'B', label:'1/29(금)~31(일)', day1:'1/29 (금)', day2:'1/30 (토)', day3:'1/31 (일)' }
+  };
+
+  var FLIGHT = {
+    icn: {
+      A: { price:553100, range:'540,300~565,900', out:'08:15 → 10:40', ret:'16:50 · 18:35' },
+      B: { price:553700, range:'542,900~564,500', out:'08:15 → 10:40', ret:'16:50 · 18:35' }
+    },
+    cjj: {
+      A: { price:592000, range:'592,000~', out:'06:55 → 09:00', ret:'10:10 → 12:20' },
+      B: { price:655700, range:'655,700~', out:'06:40 → 08:50', ret:'10:10 → 12:20' }
+    },
+    miy: {
+      A: { price:405000, range:'35~46만', out:'09:20 → 11:00', ret:'12:10 → 13:55' },
+      B: { price:405000, range:'35~46만', out:'09:20 → 11:00', ret:'12:10 → 13:55' }
+    }
+  };
+
+  var OPTIONS = [
+    {
+      id:'ok-kanucha', region:'okinawa', name:'카누차 자유골프',
+      sub:'북부 리조트 · 숙소+코스 일체형',
+      parts:{ A:{flight:55.3,lodging:16.2,golf:59.9,etc:13.1}, B:{flight:55.4,lodging:28.2,golf:66.5,etc:11.4} },
+      range:{ A:[142,147], B:[159,164] },
+      holes:{ icn:'36홀 기준', cjj:'36홀 기준' },
+      basis:'항공 인천 LCC 8인 조회 운임 · 카누차 1월 톱시즌 숙박(목 14만·금 18.4만 원/실) · 그린피 2라운드(36홀) 기준, 숙박객 평일 ¥31,500·주말 ¥38,500(1인) · 1라운드 추가 시 +29.9만(평일)/+36.6만(주말) · 기타 식사·이동·카트·입욕세·예비비.'
+    },
+    {
+      id:'ok-pgm', region:'okinawa', name:'PGM + 온나손',
+      sub:'토너먼트급 코스 · 가성비 균형',
+      parts:{ A:{flight:55.3,lodging:16.0,golf:45.6,etc:20.1}, B:{flight:55.4,lodging:22.0,golf:54.2,etc:19.9} },
+      range:{ A:[135,155], B:[135,155] },
+      holes:{ icn:'36홀 기준', cjj:'36홀 기준' },
+      basis:'항공 인천 LCC · 온나손 숙소 2박 · PGM 2라운드(36홀) 기준, 주말 그린피 상단 ¥33,120(1인) · 1라운드 추가 시 +18~27만 · 기타 식사·렌터카·카트·예비비.'
+    },
+    {
+      id:'ok-naha', region:'okinawa', name:'나하 시내 + PGM급',
+      sub:'휴잇트 리조트 · 국제거리 미식',
+      parts:{ A:{flight:55.3,lodging:14.0,golf:36.2,etc:11.5}, B:{flight:55.4,lodging:16.5,golf:45.2,etc:12.9} },
+      range:{ A:[117,123], B:[130,135] },
+      holes:{ icn:'36홀 기준', cjj:'36홀 기준' },
+      basis:'항공 인천 LCC · 휴잇트 리조트 나하 2박(토요일 약 19만 원/실) · PGM급 2라운드(36홀) 기준 · 나하↔온나 이동 약 1시간.'
+    },
+    {
+      id:'ok-package', region:'okinawa', name:'오키나와 패키지',
+      sub:'항공+숙소+그린피 상품',
+      parts:{ A:{flight:55.3,lodging:48.0,golf:55.0,etc:25.7}, B:{flight:55.4,lodging:54.0,golf:60.0,etc:22.6} },
+      range:{ A:[182,195], B:[182,195] },
+      holes:{ icn:'36홀 기준', cjj:'36홀 기준' },
+      basis:'여행사 카누차 베이 2박 3일 패키지 182~195만 원대. 항공·숙소·그린피 포함, 포함 라운드 수·식사·이동 범위는 상품마다 다릅니다. 나하 시내 패키지는 177~195만 원대.'
+    },
+    {
+      id:'miy-package', region:'miyazaki', name:'시가이아 VIP',
+      sub:'5성 오션타워 · 온천 · 석식 1회',
+      parts:{ A:{flight:40.5,lodging:50.0,golf:55.0,etc:29.5}, B:{flight:42.0,lodging:55.0,golf:65.0,etc:33.0} },
+      range:{ A:[175,null], B:[195,null] },
+      holes:{ icn:'36홀 기준' },
+      basis:'시가이아 VIP 패키지 175만 원~(목) / 195만 원~(금). 항공·오션타워·천연온천·석식 1회·피닉스CC 또는 톰왓슨 2라운드 포함.'
+    },
+    {
+      id:'miy-free', region:'miyazaki', name:'미야자키 노캐디 자유',
+      sub:'톰왓슨 + 노캐디 코스 조합',
+      parts:{ A:{flight:40.5,lodging:36.0,golf:45.0,etc:23.5}, B:{flight:42.0,lodging:42.0,golf:50.0,etc:24.0} },
+      range:{ A:[140,160], B:[140,160] },
+      holes:{ icn:'36홀 기준' },
+      basis:'항공 아시아나 35~46만 원 · 숙소 2박 · 톰왓슨+노캐디 코스 2라운드(36홀) 그린피 · 렌터카·식사·온천 입욕료 포함 추정.'
+    }
+  ];
+
+  var state = { date:'A', origin:'icn', opt:'ok-kanucha', tl:'ok-icn', day:'all' };
+
+  function findOpt(id){
+    for (var i=0;i<OPTIONS.length;i++){ if (OPTIONS[i].id === id) return OPTIONS[i]; }
+    return OPTIONS[0];
+  }
+  function round1(n){ return Math.round(n * 10) / 10; }
+  function fmt1(n){
+    var v = round1(n);
+    return (v % 1 === 0) ? String(v) : v.toFixed(1);
+  }
+  function comma(n){
+    return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function icon(name){
+    return '<svg class="ic" aria-hidden="true"><use href="#i-' + name + '"></use></svg>';
+  }
+
+  function calc(opt, dateKey, origin){
+    var dk = dateKey || state.date;
+    var org = (opt.region === 'okinawa') ? (origin || state.origin) : 'icn';
+    var p = opt.parts[dk];
+    var parts = { flight:p.flight, lodging:p.lodging, golf:p.golf, etc:p.etc };
+    var total = parts.flight + parts.lodging + parts.golf + parts.etc;
+    var shift = 0;
+    if (opt.region === 'okinawa' && org === 'cjj'){
+      shift = round1((FLIGHT.cjj[dk].price - FLIGHT.icn[dk].price) / 10000);
+      parts.flight = round1(parts.flight + shift);
+      total = round1(total + shift);
+    }
+    return { parts:parts, total:total, shift:shift, origin:org };
+  }
+
+  function rangeFor(opt){
+    var r = opt.range[state.date];
+    var shift = 0;
+    if (opt.region === 'okinawa' && state.origin === 'cjj'){
+      shift = round1((FLIGHT.cjj[state.date].price - FLIGHT.icn[state.date].price) / 10000);
+    }
+    return [ Math.round(r[0] + shift), (r[1] === null ? null : Math.round(r[1] + shift)) ];
+  }
+
+  /* ── option cards ────────────────────── */
+  function buildOptions(){
+    var grid = $('#optGrid');
+    grid.innerHTML = OPTIONS.map(function(o){
+      var regionLabel = (o.region === 'okinawa') ? '오키나와' : '미야자키';
+      return '<button type="button" class="opt" data-opt="' + o.id + '" aria-pressed="' + (o.id === state.opt) + '">' +
+        '<span class="opt-reg ' + o.region + '">' + regionLabel + '</span>' +
+        '<span class="opt-name">' + o.name + '</span>' +
+        '<span class="opt-sub">' + o.sub + '</span>' +
+        '<span class="opt-price"></span>' +
+      '</button>';
+    }).join('');
+
+    grid.addEventListener('click', function(e){
+      var b = e.target.closest('[data-opt]');
+      if (!b) return;
+      state.opt = b.getAttribute('data-opt');
+      if (findOpt(state.opt).region === 'miyazaki'){
+        state.origin = 'icn';
+        state.tl = 'miy-icn';
+      } else {
+        state.tl = 'ok-' + state.origin;
+      }
+      renderAll();
+    });
+  }
+
+  /* ── cost ────────────────────────────── */
+  function renderCost(){
+    var o = findOpt(state.opt);
+    var c = calc(o);
+    var r = rangeFor(o);
+
+    $('#totalLbl').textContent = o.name + ' · 1인 예상';
+    $('#totalNum').textContent = String(Math.round(c.total));
+    $('#holeBadge').textContent = o.holes[c.origin] || '36홀';
+
+    var rangeTxt;
+    if (r[1] === null){
+      rangeTxt = fmt1(r[0]) + '만 원~ · 8인 약 ' + comma(r[0] * 8) + '만 원~';
+    } else {
+      rangeTxt = fmt1(r[0]) + '~' + fmt1(r[1]) + '만 원 · 8인 약 ' + comma(r[0] * 8) + '~' + comma(r[1] * 8) + '만 원';
+    }
+    $('#totalRange').textContent = rangeTxt;
+
+    var otherKey = (state.date === 'A') ? 'B' : 'A';
+    var otherC = calc(o, otherKey);
+    var diff = round1(otherC.total - c.total);
+    var deltaEl = $('#totalDelta');
+    if (Math.abs(diff) < 0.05){
+      deltaEl.textContent = '두 출발일 총액이 거의 같아요';
+    } else if (diff > 0){
+      deltaEl.textContent = (otherKey === 'B' ? '금요일' : '목요일') + ' 출발은 ' + fmt1(diff) + '만 원 더 비싸요';
+    } else {
+      deltaEl.textContent = (otherKey === 'B' ? '금요일' : '목요일') + ' 출발이 ' + fmt1(-diff) + '만 원 더 저렴해요';
+    }
+    if (o.region === 'okinawa' && c.origin === 'cjj'){
+      deltaEl.textContent += ' · 청주 +' + fmt1(c.shift) + '만';
+    }
+
+    var partsDef = [
+      { key:'flight', name:'항공', color:'#0E7490' },
+      { key:'lodging', name:'숙소', color:'#B08A4F' },
+      { key:'golf', name:'골프', color:'#14532D' },
+      { key:'etc', name:'기타', color:'#94A3B8' }
+    ];
+    var vals = partsDef.map(function(p){ return c.parts[p.key]; });
+    var max = Math.max.apply(null, vals);
+
+    $('#partList').innerHTML = partsDef.map(function(p){
+      var v = c.parts[p.key];
+      var w = Math.max(3, Math.round(v / max * 100));
+      return '<div class="part">' +
+        '<span class="pname">' + p.name + '</span>' +
+        '<div class="bar"><i style="width:' + w + '%;background:' + p.color + '"></i></div>' +
+        '<span class="amt">' + fmt1(v) + '만</span>' +
+      '</div>';
+    }).join('');
+
+    $('#stack').innerHTML = partsDef.map(function(p){
+      var pct = Math.round(c.parts[p.key] / c.total * 100);
+      return '<i style="width:' + pct + '%;background:' + p.color + '"></i>';
+    }).join('');
+
+    $('#basisNote').textContent = o.basis + ' 100엔 = 950원 기준.';
+    renderWhy(o);
+
+    $$('.opt').forEach(function(b){
+      var opt = findOpt(b.getAttribute('data-opt'));
+      var oc = calc(opt);
+      b.setAttribute('aria-pressed', String(opt.id === state.opt));
+      b.querySelector('.opt-price').textContent = '약 ' + Math.round(oc.total) + '만';
+    });
+  }
+
+  function renderWhy(o){
+    var a = o.parts.A;
+    var b = o.parts.B;
+    var flightDiff;
+    if (o.region === 'okinawa'){
+      flightDiff = round1((FLIGHT[state.origin].B.price - FLIGHT[state.origin].A.price) / 10000);
+    } else {
+      flightDiff = round1(b.flight - a.flight);
+    }
+    var rows = [
+      { name:'숙소', v:round1(b.lodging - a.lodging) },
+      { name:'골프', v:round1(b.golf - a.golf) },
+      { name:'항공', v:flightDiff },
+      { name:'기타', v:round1(b.etc - a.etc) }
+    ].filter(function(x){ return Math.abs(x.v) >= 0.05; });
+    rows.sort(function(x,y){ return y.v - x.v; });
+
+    var total = round1(rows.reduce(function(s,x){ return s + x.v; }, 0));
+    var head, chips, foot;
+    if (total > 0.05){
+      head = '금요일(1/29) 출발은 목요일(1/28)보다 <b>' + fmt1(total) + '만 원 더 비쌉니다.</b>';
+    } else if (total < -0.05){
+      head = '금요일(1/29) 출발이 목요일(1/28)보다 <b>' + fmt1(-total) + '만 원 더 저렴합니다.</b>';
+    } else {
+      head = '두 출발일의 총액 차이가 거의 없습니다.';
+    }
+    chips = rows.map(function(x){
+      var cls = x.v > 0 ? 'up' : 'down';
+      var sign = x.v > 0 ? '+' : '−';
+      return '<span class="why-chip ' + cls + '">' + x.name + ' ' + sign + fmt1(Math.abs(x.v)) + '만</span>';
+    }).join('');
+
+    if (o.region === 'miyazaki'){
+      foot = '주말 숙박·그린피 할증이 차이의 대부분입니다. 항공은 목·금 차이가 크지 않습니다.';
+    } else if (state.origin === 'cjj'){
+      foot = '청주는 일요일 귀국 운임이 6.4만 원 높아 항공 비중도 큽니다. 신탄진 기준 공항까지 30분인 점과 함께 보세요.';
+    } else {
+      foot = '인천 LCC는 목·금 항공 차이가 1만 원 안쪽입니다. 비용 차이는 숙박·그린피에서 나옵니다.';
+    }
+
+    $('#whyBody').innerHTML =
+      '<p class="why-lead">' + head + '</p>' +
+      '<div class="why-rows">' + chips + '</div>' +
+      '<p class="why-foot">' + foot + '</p>';
+  }
+
+  /* ── origin / date ───────────────────── */
+  function renderOrigin(){
+    var o = findOpt(state.opt);
+    var isMiy = (o.region === 'miyazaki');
+    $$('#originSeg button').forEach(function(b){
+      var org = b.getAttribute('data-origin');
+      var disabled = isMiy && org === 'cjj';
+      b.disabled = disabled;
+      b.setAttribute('aria-pressed', String(!disabled && org === (isMiy ? 'icn' : state.origin)));
+    });
+    var hint = $('#originHint');
+    if (isMiy){
+      hint.textContent = '미야자키는 인천만 직항 · OZ158 / OZ157';
+    } else if (state.origin === 'cjj'){
+      var shift = round1((FLIGHT.cjj[state.date].price - FLIGHT.icn[state.date].price) / 10000);
+      hint.textContent = '에어로케이 · 귀국 10:10 → 36홀 · 인천 대비 +' + fmt1(shift) + '만 · 청주공항 30분';
+    } else {
+      hint.textContent = 'LCC 조·석 · 귀국 16:50/18:35 → 최대 54홀';
+    }
+  }
+
+  function renderDate(){
+    $$('.ds').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-date') === state.date));
+    });
+    var d = D[state.date];
+    var el = $('#cmpCjjOut');
+    if (el) el.textContent = FLIGHT.cjj[state.date].out;
+  }
+
+  /* ── timeline ────────────────────────── */
+  var TL = {
+    'ok-icn': {
+      label:'오키나와 · 인천',
+      note:'인천 LCC 조·석 조합(예: 트리니티 08:15 · 제주항공 16:50 / 이스타 18:35). 일정은 최대 54홀(3라운드) 예시이며, 비용의 그린피는 2라운드(36홀) 기준입니다.',
+      days:function(d){
+        return [
+          { n:1, date:d.day1, sum:'이동 + 18홀', items:[
+            { t:'06:00', icon:'clock', kind:'move', title:'인천공항 집결', desc:'8인 체크인·수하물 위탁. LCC는 카운터 마감이 빠릅니다.' },
+            { t:'08:15', icon:'plane', kind:'flight', title:'인천 → 나하', desc:'비행 2시간 25분 · 10:40 도착', tag:'인천 출발' },
+            { t:'10:40', icon:'car', kind:'move', title:'나하공항 도착', desc:'입국 후 렌터카 또는 8인 프라이빗 밴 픽업' },
+            { t:'12:00', icon:'food', kind:'food', title:'점심 & 북부로 이동', desc:'카누차·온나까지 약 1시간 40분. 이동이 길어 점심은 간단히.' },
+            { t:'13:30', icon:'flag', kind:'golf', title:'카누차 18홀', desc:'노캐디 승용카트·18홀 스루플레이. 1월 일몰 18시 전 홀아웃.', tag:'첫날부터 18홀' },
+            { t:'17:50', icon:'bed', kind:'', title:'숙소 체크인', desc:'카누차 베이 리조트' },
+            { t:'19:30', icon:'food', kind:'food', title:'저녁', desc:'리조트 다이닝 추천. 국제거리는 왕복 3시간이라 첫날은 비추천.' }
+          ]},
+          { n:2, date:d.day2, sum:'18홀 + 온천', items:[
+            { t:'07:00', icon:'food', kind:'food', title:'조식', desc:'리조트 조식' },
+            { t:'08:00', icon:'flag', kind:'golf', title:'18홀 라운딩', desc:'스루플레이. 점심은 클럽하우스에서 간단히.', tag:'오전 라운딩' },
+            { t:'12:30', icon:'food', kind:'food', title:'점심', desc:'클럽하우스' },
+            { t:'14:00', icon:'onsen', kind:'onsen', title:'자유시간', desc:'리조트 수영장·온천·연습장' },
+            { t:'18:30', icon:'food', kind:'food', title:'저녁', desc:'아구 돼지 샤부샤부 · 스테이크' }
+          ]},
+          { n:3, date:d.day3, sum:'18홀 + 귀국', items:[
+            { t:'06:30', icon:'food', kind:'food', title:'조식 · 체크아웃 준비', desc:'수하물은 프런트 보관' },
+            { t:'07:10', icon:'flag', kind:'golf', title:'18홀 라운딩', desc:'마지막 라운딩. 11:30까지 홀아웃.', tag:'54홀 완성' },
+            { t:'11:30', icon:'food', kind:'food', title:'샤워 · 클럽하우스 점심', desc:'샤워실 이용 후 공항으로' },
+            { t:'12:40', icon:'car', kind:'move', title:'나하공항 이동', desc:'약 1시간 40분' },
+            { t:'14:30', icon:'clock', kind:'move', title:'체크인 · 면세', desc:'국제선 2시간 전 도착' },
+            { t:'16:50', icon:'plane', kind:'flight', title:'나하 → 인천', desc:'18:35 출발편 선택 시 2시간 더 여유. 19:10 / 21:00 인천 도착.', tag:'저녁 귀국' }
+          ]}
+        ];
+      }
+    },
+    'ok-cjj': {
+      label:'오키나와 · 청주',
+      note:'에어로케이 청주 직항. 귀국이 오전 10:10이라 마지막 날 라운딩이 없습니다(36홀).',
+      days:function(d){
+        var dep = (d.key === 'A') ? '06:55' : '06:40';
+        var arr = (d.key === 'A') ? '09:00' : '08:50';
+        return [
+          { n:1, date:d.day1, sum:'이동 + 18홀', items:[
+            { t:'05:40', icon:'car', kind:'move', title:'청주공항 집결', desc:'신탄진에서 약 30분. 새벽 이동이라 전날 짐을 미리 싸두세요.' },
+            { t:dep, icon:'plane', kind:'flight', title:'청주 → 나하', desc:'에어로케이 · ' + arr + ' 도착', tag:'청주 직항' },
+            { t:arr, icon:'car', kind:'move', title:'나하공항 도착', desc:'입국 후 렌터카 픽업' },
+            { t:'10:30', icon:'car', kind:'move', title:'북부로 이동', desc:'카누차·온나까지 약 1시간 40분' },
+            { t:'12:00', icon:'food', kind:'food', title:'점심', desc:'공항 근처 또는 온나' },
+            { t:'12:50', icon:'flag', kind:'golf', title:'18홀 라운딩', desc:'노캐디 승용카트·스루플레이', tag:'도착 후 바로' },
+            { t:'17:10', icon:'bed', kind:'', title:'숙소 체크인', desc:'카누차 베이 리조트' },
+            { t:'18:30', icon:'food', kind:'food', title:'저녁', desc:'리조트 다이닝' }
+          ]},
+          { n:2, date:d.day2, sum:'18홀 + 온천', items:[
+            { t:'07:00', icon:'food', kind:'food', title:'조식', desc:'리조트 조식' },
+            { t:'08:00', icon:'flag', kind:'golf', title:'18홀 라운딩', desc:'스루플레이 · 점심은 클럽하우스' },
+            { t:'12:30', icon:'food', kind:'food', title:'점심', desc:'클럽하우스' },
+            { t:'14:00', icon:'onsen', kind:'onsen', title:'자유시간', desc:'온천·리조트 시설' },
+            { t:'18:30', icon:'food', kind:'food', title:'저녁', desc:'아구 돼지 · 스테이크' }
+          ]},
+          { n:3, date:d.day3, sum:'귀국 · 36홀', items:[
+            { t:'06:30', icon:'food', kind:'food', title:'조식 · 체크아웃', desc:'라운딩 없이 공항으로' },
+            { t:'07:30', icon:'car', kind:'move', title:'나하공항 이동', desc:'약 1시간 40분' },
+            { t:'09:00', icon:'clock', kind:'move', title:'체크인', desc:'국제선 1시간 10분 전' },
+            { t:'10:10', icon:'plane', kind:'flight', title:'나하 → 청주', desc:'12:20 청주 도착', tag:'오전 귀국 · 총 36홀' }
+          ]}
+        ];
+      }
+    },
+    'miy-icn': {
+      label:'미야자키 · 인천',
+      note:'아시아나 OZ158/OZ157 매일 운항(2026-12-18~2027-03-27). 피닉스CC는 캐디·도보가 기본입니다.',
+      days:function(d){
+        return [
+          { n:1, date:d.day1, sum:'이동 + 18홀', items:[
+            { t:'07:20', icon:'clock', kind:'move', title:'인천공항 집결', desc:'8인 체크인·수하물 위탁' },
+            { t:'09:20', icon:'plane', kind:'flight', title:'인천 → 미야자키', desc:'OZ158 · 11:00 도착 (1시간 40분)', tag:'매일 직항' },
+            { t:'11:00', icon:'car', kind:'move', title:'미야자키공항 도착', desc:'렌터카 또는 호텔 셔틀 (약 30분)' },
+            { t:'11:50', icon:'food', kind:'food', title:'시가이아 도착', desc:'짐 보관 후 점심' },
+            { t:'13:20', icon:'flag', kind:'golf', title:'톰 왓슨 GC 18홀', desc:'노캐디 승용카트. 겨울 서리로 티오프가 늦어질 수 있어 여유 있게.', tag:'첫날 18홀' },
+            { t:'17:40', icon:'bed', kind:'', title:'숙소 체크인', desc:'피닉스 시가이아 오션 타워' },
+            { t:'18:30', icon:'food', kind:'food', title:'석식', desc:'미야자키규 또는 호텔 뷔페' },
+            { t:'20:00', icon:'onsen', kind:'onsen', title:'소센큐 온천', desc:'츠키요미·신게츠 무제한' }
+          ]},
+          { n:2, date:d.day2, sum:'18홀 + 온천', items:[
+            { t:'07:30', icon:'food', kind:'food', title:'조식', desc:'호텔 뷔페' },
+            { t:'08:30', icon:'flag', kind:'golf', title:'피닉스 CC 18홀', desc:'기본 상품은 캐디 필수·도보. 노캐디를 원하면 톰왓슨·미야자키CC로 변경.', tag:'캐디·도보 기본' },
+            { t:'13:00', icon:'food', kind:'food', title:'점심', desc:'클럽하우스' },
+            { t:'14:30', icon:'onsen', kind:'onsen', title:'자유시간', desc:'온천·실내 풀·스파' },
+            { t:'18:30', icon:'food', kind:'food', title:'저녁', desc:'지토리 숯불구이' }
+          ]},
+          { n:3, date:d.day3, sum:'귀국 · 36홀', items:[
+            { t:'07:00', icon:'onsen', kind:'onsen', title:'조식 · 마지막 온천', desc:'체크아웃 전 온천 한 번' },
+            { t:'09:00', icon:'bed', kind:'move', title:'체크아웃', desc:'짐은 프런트에서 정리' },
+            { t:'09:40', icon:'car', kind:'move', title:'미야자키공항 이동', desc:'약 30분' },
+            { t:'10:30', icon:'clock', kind:'move', title:'체크인', desc:'국제선 1시간 40분 전' },
+            { t:'12:10', icon:'plane', kind:'flight', title:'미야자키 → 인천', desc:'OZ157 · 13:55 인천 도착', tag:'오전 귀국 · 총 36홀' }
+          ]}
+        ];
+      }
+    }
+  };
+
+  function optionNote(regionId){
+    var o = findOpt(state.opt);
+    var timelineIsOki = (regionId.indexOf('ok-') === 0);
+    if ((o.region === 'okinawa') !== timelineIsOki) return '';
+    if (o.id === 'ok-naha'){
+      return (regionId === 'ok-icn')
+        ? ' 나하 시내 숙소는 코스까지 약 1시간이라 첫날 티오프를 30~60분 늦추세요. 3라운드면 이동이 빡빡합니다.'
+        : ' 나하 시내 숙소는 코스까지 약 1시간이라 첫날 티오프를 30분 늦추세요.';
+    }
+    if (o.id === 'ok-kanucha' && regionId === 'ok-icn') return ' 1라운드 추가 시 카누차 그린피 +29.9만(평일)/+36.6만(주말).';
+    if (o.id === 'ok-pgm' && regionId === 'ok-icn') return ' 1라운드 추가 시 PGM 그린피 +18~27만.';
+    if (o.id === 'miy-free') return ' Day 2는 피닉스 CC 대신 톰 왓슨·미야자키 CC 노캐디로 바꾸면 됩니다.';
+    if (o.id === 'ok-package') return ' 패키지 상품은 여행사가 정한 티오프·포함 라운드 수를 따릅니다.';
+    return '';
+  }
+
+  function renderTimeline(){
+    var region = TL[state.tl];
+    var days = region.days(D[state.date]);
+    var html = '';
+    days.forEach(function(day){
+      if (state.day !== 'all' && String(day.n) !== state.day) return;
+      html += '<div class="tl-day">' +
+        '<div class="tl-day-head"><span class="d">DAY ' + day.n + '</span><span class="date">' + day.date + '</span><span class="sum">' + day.sum + '</span></div>' +
+        '<div class="tl-list">';
+      day.items.forEach(function(it){
+        html += '<div class="tl-item ' + (it.kind ? 'is-' + it.kind : '') + '">' +
+          '<div class="tl-time">' + it.t + '</div>' +
+          '<div class="tl-rail"><span class="dot">' + icon(it.icon) + '</span></div>' +
+          '<div class="tl-body"><b>' + it.title + '</b>' +
+            (it.desc ? '<p>' + it.desc + '</p>' : '') +
+            (it.tag ? '<span class="tag">' + it.tag + '</span>' : '') +
+          '</div>' +
+        '</div>';
+      });
+      html += '</div></div>';
+    });
+    $('#timeline').innerHTML = html;
+    $('#tlNote').textContent = region.note + optionNote(state.tl);
+
+    $$('#regionTabs .tab').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-tl') === state.tl));
+    });
+    $$('#dayChips .chip').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-day') === state.day));
+    });
+  }
+
+  /* ── share text ──────────────────────── */
+  function summaryText(){
+    var d = D[state.date];
+    var o = findOpt(state.opt);
+    var c = calc(o);
+    var kan = findOpt('ok-kanucha');
+    var nah = findOpt('ok-naha');
+    var mPkg = findOpt('miy-package');
+    var mFree = findOpt('miy-free');
+    var rk = rangeFor(kan);
+    var rn = rangeFor(nah);
+    var rmp = mPkg.range[state.date];
+    var rmf = mFree.range[state.date];
+    var org = (state.origin === 'icn') ? '인천' : '청주';
+
+    function rng(r){
+      return (r[1] === null) ? (fmt1(r[0]) + '만~') : (fmt1(r[0]) + '~' + fmt1(r[1]) + '만');
+    }
+
+    var L = [];
+    L.push('⛳ 2027년 1월 일본 골프여행 비교 (8명·2박3일)');
+    L.push('🗓 ' + d.label + ' 출발 기준');
+    L.push('');
+    L.push('【오키나와】');
+    L.push('· 1월 말 19.8°C / 14.9°C · 반팔+바람막이');
+    L.push('· 100% 노캐디 승용카트 · 18홀 스루플레이');
+    L.push('· 직항 인천 08:15→10:40 / 귀국 16:50·18:35 → 최대 54홀');
+    L.push('· 청주 ' + FLIGHT.cjj[state.date].out + ' / 귀국 10:10 → 36홀');
+    L.push('· ' + org + ' 출발 1인 ' + rng(rk) + ' (카누차) / ' + rng(rn) + ' (나하) · 2라운드');
+    L.push('· 강점: 따뜻함·노캐디·국제거리 먹거리');
+    L.push('');
+    L.push('【미야자키】');
+    L.push('· 1월 말 12.6~13.0°C / 2.8~3.0°C · 아침 패딩 필수');
+    L.push('· 일조 193시간(오키나와 2배) · 강수 5.7일');
+    L.push('· 톰왓슨 노캐디 / 피닉스CC는 캐디·도보 기본');
+    L.push('· 직항 인천 09:20→11:00 / 귀국 12:10→13:55 → 36홀');
+    L.push('· 1인 ' + rng(rmp) + ' (시가이아 VIP) / ' + rng(rmf) + ' (노캐디 자유) · 2라운드');
+    L.push('· 강점: 맑은 날씨·5성 리조트·천연온천·미야자키규');
+    L.push('');
+    L.push('👉 지금 화면: ' + o.name + ' · 1인 약 ' + Math.round(c.total) + '만 원 (8인 약 ' + comma(Math.round(c.total) * 8) + '만 원, ' + (c.origin === 'icn' ? '인천' : '청주') + ' 출발)');
+    L.push('');
+    L.push('따뜻함+노캐디+가성비 = 오키나와');
+    L.push('온천+미식+리조트 = 미야자키');
+    L.push('댓글로 오키나와 / 미야자키 의견 주세요!');
+    return L.join('\n');
+  }
+
+  function renderSummary(){
+    $('#sharePre').textContent = summaryText();
+  }
+
+  /* ── all ─────────────────────────────── */
+  function renderAll(){
+    renderDate();
+    renderOrigin();
+    renderCost();
+    renderTimeline();
+    renderSummary();
+  }
+
+  /* ── events ──────────────────────────── */
+  $$('.ds').forEach(function(b){
+    b.addEventListener('click', function(){
+      state.date = b.getAttribute('data-date');
+      renderAll();
+    });
+  });
+
+  $('#originSeg').addEventListener('click', function(e){
+    var b = e.target.closest('[data-origin]');
+    if (!b || b.disabled) return;
+    state.origin = b.getAttribute('data-origin');
+    if (state.tl.indexOf('ok-') === 0) state.tl = 'ok-' + state.origin;
+    renderAll();
+  });
+
+  $('#regionTabs').addEventListener('click', function(e){
+    var b = e.target.closest('[data-tl]');
+    if (!b) return;
+    state.tl = b.getAttribute('data-tl');
+    if (state.tl.indexOf('ok-') === 0 && findOpt(state.opt).region === 'okinawa'){
+      state.origin = state.tl.slice(3);
+    }
+    renderAll();
+  });
+
+  $('#dayChips').addEventListener('click', function(e){
+    var b = e.target.closest('[data-day]');
+    if (!b) return;
+    state.day = b.getAttribute('data-day');
+    renderTimeline();
+  });
+
+  var toastTimer = null;
+  function toast(msg){
+    var t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2800);
+  }
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.left = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(err){ ok = false; }
+    document.body.removeChild(ta);
+    if (ok){
+      toast('복사했어요. 카카오톡에 붙여넣기 하세요.');
+    } else {
+      toast('복사가 안 되면 위 요약을 길게 눌러 선택해 주세요.');
+    }
+  }
+
+  $('#copyBtn').addEventListener('click', function(){
+    var text = summaryText();
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast('복사했어요. 카카오톡에 붙여넣기 하세요.');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  });
+
+  $('#shareBtn').addEventListener('click', function(){
+    var text = summaryText();
+    if (navigator.share){
+      navigator.share({ title:'2027년 1월 일본 골프여행 비교', text:text }).catch(function(){});
+    } else {
+      fallbackCopy(text);
+    }
+  });
+
+  var tb = $('#toolbar');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 8) tb.classList.add('stuck');
+    else tb.classList.remove('stuck');
+  }, { passive:true });
+
+  /* ── init ────────────────────────────── */
+  buildOptions();
+  renderAll();
+})();
+</script>
+</body>
+</html>
